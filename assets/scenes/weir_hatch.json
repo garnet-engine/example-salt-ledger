@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "root": {
+    "id": "weir_hatch",
+    "children": [
+      {
+        "id": "well",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.01,
+              "sx": 0.82,
+              "sy": 0.1,
+              "sz": 0.74
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "coaming",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.08,
+              "sx": 0.86,
+              "sy": 0.17,
+              "sz": 0.78
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "hatch_ring",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "slat0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.53,
+              "y": 0.15,
+              "z": -0.33,
+              "sx": 0.15,
+              "sy": 0.09,
+              "sz": 0.49
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "slat1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.35,
+              "y": 0.15,
+              "z": -0.33,
+              "sx": 0.15,
+              "sy": 0.09,
+              "sz": 0.49
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "slat2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.17,
+              "y": 0.15,
+              "z": -0.33,
+              "sx": 0.15,
+              "sy": 0.09,
+              "sz": 0.49
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "slat3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.01,
+              "y": 0.15,
+              "z": -0.33,
+              "sx": 0.15,
+              "sy": 0.09,
+              "sz": 0.49
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "slat4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.19,
+              "y": 0.15,
+              "z": -0.33,
+              "sx": 0.15,
+              "sy": 0.09,
+              "sz": 0.49
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "slat5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.37,
+              "y": 0.15,
+              "z": -0.33,
+              "sx": 0.15,
+              "sy": 0.09,
+              "sz": 0.49
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "slat6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.55,
+              "y": 0.15,
+              "z": -0.33,
+              "sx": 0.15,
+              "sy": 0.09,
+              "sz": 0.49
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "handrail",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.69,
+              "z": -0.34,
+              "ry": 85,
+              "sx": 0.43,
+              "sy": 0.43,
+              "sz": 0.43
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "handrail-asset",
+            "instance": "ladder"
+          }
+        ]
+      }
+    ]
+  }
+}

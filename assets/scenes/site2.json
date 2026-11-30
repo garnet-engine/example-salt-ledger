@@ -1,0 +1,1652 @@
+{
+  "version": 1,
+  "root": {
+    "id": "site2",
+    "children": [
+      {
+        "id": "placed0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.38,
+              "z": -0.53
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed0-assembly",
+            "instance": "pot"
+          }
+        ]
+      },
+      {
+        "id": "placed1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.45,
+              "z": -2.81,
+              "ry": 7.2307
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed1-assembly",
+            "instance": "coopering"
+          }
+        ]
+      },
+      {
+        "id": "placed2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -7.35,
+              "z": -0.88,
+              "ry": 7.8151
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed2-assembly",
+            "instance": "bench"
+          }
+        ]
+      },
+      {
+        "id": "placed3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.97,
+              "z": -1.46,
+              "ry": 1.2147
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed3-assembly",
+            "instance": "rack"
+          }
+        ]
+      },
+      {
+        "id": "placed4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.08,
+              "z": -2.17,
+              "ry": -6.5031
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed4-assembly",
+            "instance": "post"
+          }
+        ]
+      },
+      {
+        "id": "placed5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.19,
+              "z": -0.63,
+              "ry": -8.2391
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed5-assembly",
+            "instance": "pitcher"
+          }
+        ]
+      },
+      {
+        "id": "feature3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.5,
+              "y": -0.15,
+              "z": 0.39,
+              "ry": 54,
+              "sx": 0.48,
+              "sy": 0.56,
+              "sz": 1.05
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "feature3-assembly",
+            "instance": "bridge"
+          }
+        ]
+      },
+      {
+        "id": "root_bank7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.075,
+              "z": -2.099,
+              "ry": -53.5308,
+              "sx": 0.701,
+              "sy": 0.813
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank7-asset",
+            "instance": "root_bank"
+          }
+        ]
+      },
+      {
+        "id": "root_bank8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.525,
+              "z": -0.854,
+              "ry": -77.5249,
+              "sx": 0.5673,
+              "sy": 0.766
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank8-asset",
+            "instance": "root_bank2"
+          }
+        ]
+      },
+      {
+        "id": "root_bank9",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.8,
+              "z": 0.012,
+              "ry": -27.3239,
+              "sx": 0.6621,
+              "sy": 0.953
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank9-asset",
+            "instance": "root_bank2"
+          }
+        ]
+      },
+      {
+        "id": "root_bank10",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.73,
+              "z": 0.367,
+              "ry": -33.4078,
+              "sx": 0.552,
+              "sy": 1.076
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank10-asset",
+            "instance": "root_bank2"
+          }
+        ]
+      },
+      {
+        "id": "root_bank11",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.91,
+              "z": 0.782,
+              "ry": -41.5318,
+              "sx": 0.4584,
+              "sy": 0.739
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank11-asset",
+            "instance": "root_bank2"
+          }
+        ]
+      },
+      {
+        "id": "root_bank12",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -8.86,
+              "z": 1.471,
+              "ry": -23.2526,
+              "sx": 0.6829,
+              "sy": 1.321
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank12-asset",
+            "instance": "root_bank2"
+          }
+        ]
+      },
+      {
+        "id": "root_bank13",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -7.815,
+              "z": 2.428,
+              "ry": -55.9807,
+              "sx": 0.7097,
+              "sy": 1.12
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank13-asset",
+            "instance": "root_bank"
+          }
+        ]
+      },
+      {
+        "id": "root_bank14",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.805,
+              "z": 3.858,
+              "ry": -45.2358,
+              "sx": 0.8423,
+              "sy": 0.735
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank14-asset",
+            "instance": "root_bank"
+          }
+        ]
+      },
+      {
+        "id": "root_bank15",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.305,
+              "z": 4.993,
+              "ry": -12.2913,
+              "sx": 0.898,
+              "sy": 1.373
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank15-asset",
+            "instance": "root_bank2"
+          }
+        ]
+      },
+      {
+        "id": "root_bank16",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.275,
+              "z": 4.286,
+              "ry": 66.6891,
+              "sx": 0.6565,
+              "sy": 1.042
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank16-asset",
+            "instance": "root_bank"
+          }
+        ]
+      },
+      {
+        "id": "root_bank17",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.1,
+              "z": 3.14,
+              "ry": 78.2749,
+              "sx": 0.5307,
+              "sy": 0.878
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank17-asset",
+            "instance": "root_bank2"
+          }
+        ]
+      },
+      {
+        "id": "root_bank18",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.52,
+              "z": 2.04,
+              "ry": 61.46,
+              "sx": 0.6361,
+              "sy": 1.035
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank18-asset",
+            "instance": "root_bank1"
+          }
+        ]
+      },
+      {
+        "id": "root_bank19",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.375,
+              "z": 1.085,
+              "ry": 35.2382,
+              "sx": 0.6542,
+              "sy": 1.012
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank19-asset",
+            "instance": "root_bank1"
+          }
+        ]
+      },
+      {
+        "id": "root_bank20",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.55,
+              "z": 0.775,
+              "ry": -6.789,
+              "sx": 0.622,
+              "sy": 0.965
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank20-asset",
+            "instance": "root_bank1"
+          }
+        ]
+      },
+      {
+        "id": "root_bank21",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.745,
+              "z": 1.105,
+              "ry": -24.291,
+              "sx": 0.6077,
+              "sy": 1.321
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank21-asset",
+            "instance": "root_bank2"
+          }
+        ]
+      },
+      {
+        "id": "root_bank22",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.95,
+              "z": -3.375,
+              "ry": -12.4855,
+              "sx": 0.7029,
+              "sy": 0.87
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank22-asset",
+            "instance": "root_bank"
+          }
+        ]
+      },
+      {
+        "id": "root_bank23",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.4,
+              "z": -2.89,
+              "ry": -23.7495,
+              "sx": 0.8033,
+              "sy": 1.117
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank23-asset",
+            "instance": "root_bank1"
+          }
+        ]
+      },
+      {
+        "id": "root_bank24",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 6.58,
+              "z": -2.015,
+              "ry": -51.7269,
+              "sx": 0.6806,
+              "sy": 1.183
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank24-asset",
+            "instance": "root_bank2"
+          }
+        ]
+      },
+      {
+        "id": "root_bank25",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 7.62,
+              "z": -1.12,
+              "ry": -29.8459,
+              "sx": 0.6895,
+              "sy": 0.853
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank25-asset",
+            "instance": "root_bank1"
+          }
+        ]
+      },
+      {
+        "id": "root_bank26",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 8.585,
+              "z": 3.775,
+              "ry": 77.1787,
+              "sx": 0.729,
+              "sy": 0.947
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank26-asset",
+            "instance": "root_bank2"
+          }
+        ]
+      },
+      {
+        "id": "root_bank27",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 9.12,
+              "z": 2.68,
+              "ry": 45.0,
+              "sx": 0.513,
+              "sy": 0.977
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank27-asset",
+            "instance": "root_bank2"
+          }
+        ]
+      },
+      {
+        "id": "root_bank28",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 9.995,
+              "z": 2.25,
+              "ry": 6.7757,
+              "sx": 0.4986,
+              "sy": 0.899
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "root_bank28-asset",
+            "instance": "root_bank1"
+          }
+        ]
+      },
+      {
+        "id": "objective",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.9,
+              "z": -2.03
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "objective-asset",
+            "instance": "resin_altar"
+          }
+        ]
+      },
+      {
+        "id": "brook-bed0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.65,
+              "z": -0.7648,
+              "ry": -24
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 0.63,
+              "depth": 0.51
+            }
+          }
+        ]
+      },
+      {
+        "id": "brook-bed1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.11,
+              "z": -0.5893,
+              "ry": -24
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 0.63,
+              "depth": 0.51
+            }
+          }
+        ]
+      },
+      {
+        "id": "brook-bed2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.57,
+              "z": -0.45,
+              "ry": -24
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 0.63,
+              "depth": 0.51
+            }
+          }
+        ]
+      },
+      {
+        "id": "brook-bed3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.03,
+              "z": -0.307,
+              "ry": -24
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 0.63,
+              "depth": 0.51
+            }
+          }
+        ]
+      },
+      {
+        "id": "brook-bed4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.49,
+              "z": -0.1218,
+              "ry": -24
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 0.63,
+              "depth": 0.51
+            }
+          }
+        ]
+      },
+      {
+        "id": "brook-bed8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.67,
+              "z": 1.1,
+              "ry": -24
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 0.63,
+              "depth": 0.51
+            }
+          }
+        ]
+      },
+      {
+        "id": "brook-bed9",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.21,
+              "z": 1.3813,
+              "ry": -24
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 0.63,
+              "depth": 0.51
+            }
+          }
+        ]
+      },
+      {
+        "id": "brook-bed10",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.75,
+              "z": 1.5981,
+              "ry": -24
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 0.63,
+              "depth": 0.51
+            }
+          }
+        ]
+      },
+      {
+        "id": "west-bank38",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.2493,
+              "z": -2.654,
+              "ry": 102.1552,
+              "sx": 1.1659,
+              "sy": 0.9386
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank38-asset",
+            "instance": "root_bank"
+          }
+        ]
+      },
+      {
+        "id": "west-bank39",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.3991,
+              "z": 2.038,
+              "ry": 98.9525,
+              "sx": 1.0122,
+              "sy": 0.9666
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank39-asset",
+            "instance": "root_bank1"
+          }
+        ]
+      },
+      {
+        "id": "west-bank40",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.4288,
+              "z": 4.113,
+              "ry": 83.3355,
+              "sx": 1.0122,
+              "sy": 0.9055
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank40-asset",
+            "instance": "root_bank1"
+          }
+        ]
+      },
+      {
+        "id": "east-bank41",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.3842,
+              "z": -2.938,
+              "ry": 82.6616,
+              "sx": 0.8902,
+              "sy": 0.9883
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank41-asset",
+            "instance": "root_bank1"
+          }
+        ]
+      },
+      {
+        "id": "east-bank42",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.3916,
+              "z": -1.113,
+              "ry": 96.9259,
+              "sx": 0.8902,
+              "sy": 0.6785
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank42-asset",
+            "instance": "root_bank"
+          }
+        ]
+      },
+      {
+        "id": "east-bank43",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.6766,
+              "z": 3.705,
+              "ry": 95.1534,
+              "sx": 1.4098,
+              "sy": 0.9232
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank43-asset",
+            "instance": "root_bank1"
+          }
+        ]
+      },
+      {
+        "id": "uprooted-bank1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.4464,
+              "z": -0.968,
+              "ry": -82.341,
+              "sx": 1.024,
+              "sy": 1.024,
+              "sz": 1.024
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "uprooted-bank1-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "uprooted-bank2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.2167,
+              "z": 1.07,
+              "ry": 52.392,
+              "sx": 0.769,
+              "sy": 0.769,
+              "sz": 0.769
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "uprooted-bank2-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "uprooted-bank3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.5909,
+              "z": -1.414,
+              "ry": 8.424,
+              "sx": 0.525,
+              "sy": 0.525,
+              "sz": 0.525
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "uprooted-bank3-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "uprooted-bank4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.7105,
+              "z": 0.384,
+              "ry": -10.977,
+              "sx": 0.777,
+              "sy": 0.777,
+              "sz": 0.777
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "uprooted-bank4-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "uprooted-bank5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.9651,
+              "z": -0.119,
+              "ry": -74.984,
+              "sx": 0.508,
+              "sy": 0.508,
+              "sz": 0.508
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "uprooted-bank5-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "uprooted-bank6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.8594,
+              "z": -0.411,
+              "ry": 29.118,
+              "sx": 0.944,
+              "sy": 0.944,
+              "sz": 0.944
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "uprooted-bank6-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "uprooted-bank7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.811,
+              "z": -0.987,
+              "ry": 19.196,
+              "sx": 0.566,
+              "sy": 0.566,
+              "sz": 0.566
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "uprooted-bank7-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "uprooted-bank8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.7185,
+              "z": -0.517,
+              "ry": 74.661,
+              "sx": 0.774,
+              "sy": 0.774,
+              "sz": 0.774
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "uprooted-bank8-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "dripping-coppice1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.2267,
+              "z": 2.84,
+              "ry": 35.41,
+              "sx": 0.641,
+              "sy": 0.641,
+              "sz": 0.641
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "dripping-coppice1-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "dripping-coppice2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.5901,
+              "z": 1.889,
+              "ry": -0.115,
+              "sx": 1.125,
+              "sy": 1.125,
+              "sz": 1.125
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "dripping-coppice2-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "dripping-coppice3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.8769,
+              "z": 2.965,
+              "ry": 97.297,
+              "sx": 0.696,
+              "sy": 0.696,
+              "sz": 0.696
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "dripping-coppice3-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "dripping-coppice4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.0347,
+              "z": 1.425,
+              "ry": 71.212,
+              "sx": 0.542,
+              "sy": 0.542,
+              "sz": 0.542
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "dripping-coppice4-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "dripping-coppice5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.7669,
+              "z": 1.804,
+              "ry": -55.625,
+              "sx": 0.844,
+              "sy": 0.844,
+              "sz": 0.844
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "dripping-coppice5-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "dripping-coppice6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.2968,
+              "z": 2.14,
+              "ry": 84.163,
+              "sx": 0.571,
+              "sy": 0.571,
+              "sz": 0.571
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "dripping-coppice6-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "dripping-coppice7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.3232,
+              "z": 0.975,
+              "ry": -91.417,
+              "sx": 0.742,
+              "sy": 0.742,
+              "sz": 0.742
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "dripping-coppice7-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "dripping-coppice8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.7662,
+              "z": 2.146,
+              "ry": 73.168,
+              "sx": 0.558,
+              "sy": 0.558,
+              "sz": 0.558
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "dripping-coppice8-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "dripping-coppice9",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.3682,
+              "z": 2.401,
+              "ry": -19.899,
+              "sx": 0.441,
+              "sy": 0.441,
+              "sz": 0.441
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "dripping-coppice9-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "dripping-coppice10",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.559,
+              "z": 3.334,
+              "ry": 47.952,
+              "sx": 0.498,
+              "sy": 0.498,
+              "sz": 0.498
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "dripping-coppice10-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "dripping-coppice11",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.6478,
+              "z": 1.737,
+              "ry": -154.362,
+              "sx": 0.624,
+              "sy": 0.624,
+              "sz": 0.624
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "dripping-coppice11-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "dripping-coppice12",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.5152,
+              "z": 2.588,
+              "ry": -96.11,
+              "sx": 0.712,
+              "sy": 0.712,
+              "sz": 0.712
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "dripping-coppice12-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "bridge-head1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -8.6085,
+              "z": 3.589,
+              "ry": -24.863,
+              "sx": 0.949,
+              "sy": 0.949,
+              "sz": 0.949
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "bridge-head1-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "bridge-head2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -7.2712,
+              "z": 3.276,
+              "ry": 66.111,
+              "sx": 0.721,
+              "sy": 0.721,
+              "sz": 0.721
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "bridge-head2-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "bridge-head3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -7.41,
+              "z": 4.358,
+              "ry": -83.018,
+              "sx": 0.869,
+              "sy": 0.869,
+              "sz": 0.869
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "bridge-head3-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "bridge-head4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.6608,
+              "z": 3.877,
+              "ry": 40.892,
+              "sx": 0.56,
+              "sy": 0.56,
+              "sz": 0.56
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "bridge-head4-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "upper-clearing1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 6.7383,
+              "z": -2.061,
+              "ry": 87.231,
+              "sx": 0.527,
+              "sy": 0.527,
+              "sz": 0.527
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "upper-clearing1-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "upper-clearing2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 8.1599,
+              "z": -2.07,
+              "ry": -100.731,
+              "sx": 0.509,
+              "sy": 0.509,
+              "sz": 0.509
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "upper-clearing2-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "upper-clearing3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 7.3341,
+              "z": -3.035,
+              "ry": 33.829,
+              "sx": 0.759,
+              "sy": 0.759,
+              "sz": 0.759
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "upper-clearing3-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "upper-clearing4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 8.2274,
+              "z": -2.957,
+              "ry": 70.097,
+              "sx": 0.701,
+              "sy": 0.701,
+              "sz": 0.701
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "upper-clearing4-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "upper-clearing5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.9054,
+              "z": -3.291,
+              "ry": -84.117,
+              "sx": 0.466,
+              "sy": 0.466,
+              "sz": 0.466
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "upper-clearing5-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      },
+      {
+        "id": "upper-clearing6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 6.6901,
+              "z": -3.531,
+              "ry": 73.182,
+              "sx": 0.468,
+              "sy": 0.468,
+              "sz": 0.468
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "upper-clearing6-asset",
+            "instance": "fern_stool"
+          }
+        ]
+      }
+    ]
+  }
+}

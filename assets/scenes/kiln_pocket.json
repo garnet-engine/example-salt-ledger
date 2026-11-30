@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "root": {
+    "id": "kiln_pocket",
+    "children": [
+      {
+        "id": "furnace",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.52,
+              "z": -0.19,
+              "ry": -12,
+              "sx": 0.8,
+              "sy": 0.8,
+              "sz": 0.8
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "furnace-asset",
+            "instance": "kiln"
+          }
+        ]
+      },
+      {
+        "id": "crocks",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.36,
+              "z": 0.13,
+              "sx": 0.73,
+              "sy": 0.73,
+              "sz": 0.73
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "crocks-asset",
+            "instance": "glazeware"
+          }
+        ]
+      },
+      {
+        "id": "pitcher",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.46,
+              "z": -0.53,
+              "sx": 0.67,
+              "sy": 0.67,
+              "sz": 0.67
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pitcher-asset",
+            "instance": "pitcher"
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 1.91,
+          "depth": 1.04
+        }
+      }
+    ]
+  }
+}

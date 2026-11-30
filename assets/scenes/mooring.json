@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "root": {"id": "mooring",
+   "components": [{"type": "footprint", "version": 1, "values": {"width": 1.95, "depth": 0.35}}],
+    "children": [
+    {"id": "left",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.83}}
+    ],
+     "children": [
+      {"id": "left-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "right",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.83}}
+    ],
+     "children": [
+      {"id": "right-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "rope0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.72, "y": 0.83, "sx": 0.24, "sy": 0.052, "sz": 0.062, "rz": -10.3132}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "rope"}}
+    ]},
+    {"id": "rope1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.51, "y": 0.7736, "sx": 0.24, "sy": 0.052, "sz": 0.062, "rz": -9.2934}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "rope"}}
+    ]},
+    {"id": "rope2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.3, "y": 0.7284, "sx": 0.24, "sy": 0.052, "sz": 0.062, "rz": -6.4286}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "rope"}}
+    ]},
+    {"id": "rope3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.09, "y": 0.7033, "sx": 0.24, "sy": 0.052, "sz": 0.062, "rz": -2.2976}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "rope"}}
+    ]},
+    {"id": "rope4",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.12, "y": 0.7033, "sx": 0.24, "sy": 0.052, "sz": 0.062, "rz": 2.2976}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "rope"}}
+    ]},
+    {"id": "rope5",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.33, "y": 0.7284, "sx": 0.24, "sy": 0.052, "sz": 0.062, "rz": 6.4286}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "rope"}}
+    ]},
+    {"id": "rope6",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.54, "y": 0.7736, "sx": 0.24, "sy": 0.052, "sz": 0.062, "rz": 9.2934}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "rope"}}
+    ]},
+    {"id": "rope7",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.75, "y": 0.83, "sx": 0.24, "sy": 0.052, "sz": 0.062, "rz": 10.3132}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "rope"}}
+    ]}
+  ]}
+}

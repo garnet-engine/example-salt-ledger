@@ -1,0 +1,1221 @@
+{
+  "version": 1,
+  "root": {
+    "id": "site1",
+    "children": [
+      {
+        "id": "placed0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.35,
+              "z": -0.06
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed0-assembly",
+            "instance": "islet"
+          }
+        ]
+      },
+      {
+        "id": "placed1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.58,
+              "z": 5.14,
+              "ry": 7.2307
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed1-assembly",
+            "instance": "mooring"
+          }
+        ]
+      },
+      {
+        "id": "placed2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.31,
+              "z": -2.02,
+              "ry": 7.8151
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed2-assembly",
+            "instance": "gauge"
+          }
+        ]
+      },
+      {
+        "id": "placed3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 6.36,
+              "z": -2.56,
+              "ry": 1.2147
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed3-assembly",
+            "instance": "loading"
+          }
+        ]
+      },
+      {
+        "id": "placed4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.75,
+              "z": 5.2,
+              "ry": -6.5031
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed4-assembly",
+            "instance": "islet"
+          }
+        ]
+      },
+      {
+        "id": "placed5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.57,
+              "z": 3.86,
+              "ry": -8.2391
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed5-assembly",
+            "instance": "bollard"
+          }
+        ]
+      },
+      {
+        "id": "placed6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.72,
+              "z": 1.67,
+              "ry": -2.4007
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed6-assembly",
+            "instance": "parcel_cart"
+          }
+        ]
+      },
+      {
+        "id": "feature2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.65,
+              "z": -5.2,
+              "sx": 1.27,
+              "sy": 1.27,
+              "sz": 1.27
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "feature2-assembly",
+            "instance": "shelf_arch"
+          }
+        ]
+      },
+      {
+        "id": "maintenanceboat",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.64,
+              "y": -0.4,
+              "z": 5.54,
+              "ry": -5
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "maintenanceboat-asset",
+            "instance": "tide_skiff"
+          }
+        ]
+      },
+      {
+        "id": "skiffsteps",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.4,
+              "z": 4.5
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "skiffsteps-asset",
+            "instance": "skiff_landing"
+          }
+        ]
+      },
+      {
+        "id": "wrack_ledge10",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -9.2,
+              "z": 1.375,
+              "ry": -4.0517,
+              "sx": 1.1794,
+              "sy": 0.887
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "wrack_ledge10-asset",
+            "instance": "wrack_ledge"
+          }
+        ]
+      },
+      {
+        "id": "wrack_ledge11",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -7.065,
+              "z": 1.365,
+              "ry": 5.8016,
+              "sx": 0.9214,
+              "sy": 1.362
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "wrack_ledge11-asset",
+            "instance": "wrack_ledge1"
+          }
+        ]
+      },
+      {
+        "id": "wrack_ledge12",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.535,
+              "z": 0.935,
+              "ry": 29.3806,
+              "sx": 0.6694,
+              "sy": 1.391
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "wrack_ledge12-asset",
+            "instance": "wrack_ledge1"
+          }
+        ]
+      },
+      {
+        "id": "wrack_ledge13",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.495,
+              "z": -0.14,
+              "ry": 58.9793,
+              "sx": 0.8466,
+              "sy": 1.249
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "wrack_ledge13-asset",
+            "instance": "wrack_ledge2"
+          }
+        ]
+      },
+      {
+        "id": "wrack_ledge14",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.875,
+              "z": -1.74,
+              "ry": 78.498,
+              "sx": 0.8604,
+              "sy": 1.246
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "wrack_ledge14-asset",
+            "instance": "wrack_ledge"
+          }
+        ]
+      },
+      {
+        "id": "wrack_ledge15",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.69,
+              "z": 4.34,
+              "ry": 112.4428,
+              "sx": 0.4879,
+              "sy": 0.902
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "wrack_ledge15-asset",
+            "instance": "wrack_ledge"
+          }
+        ]
+      },
+      {
+        "id": "wrack_ledge16",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.985,
+              "z": 1.25,
+              "ry": -19.525,
+              "sx": 0.7333,
+              "sy": 1.195
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "wrack_ledge16-asset",
+            "instance": "wrack_ledge"
+          }
+        ]
+      },
+      {
+        "id": "wrack_ledge17",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.645,
+              "z": 1.298,
+              "ry": 13.2572,
+              "sx": 0.9619,
+              "sy": 1.306
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "wrack_ledge17-asset",
+            "instance": "wrack_ledge2"
+          }
+        ]
+      },
+      {
+        "id": "wrack_ledge18",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.225,
+              "z": 1.172,
+              "ry": 8.6428,
+              "sx": 0.6198,
+              "sy": 0.961
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "wrack_ledge18-asset",
+            "instance": "wrack_ledge"
+          }
+        ]
+      },
+      {
+        "id": "wrack_ledge19",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.065,
+              "z": 0.854,
+              "ry": 62.6126,
+              "sx": 0.4582,
+              "sy": 0.913
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "wrack_ledge19-asset",
+            "instance": "wrack_ledge2"
+          }
+        ]
+      },
+      {
+        "id": "wrack_ledge20",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 8.9,
+              "z": 2.375,
+              "ry": 48.6806,
+              "sx": 0.5939,
+              "sy": 1.066
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "wrack_ledge20-asset",
+            "instance": "wrack_ledge2"
+          }
+        ]
+      },
+      {
+        "id": "wrack_ledge21",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 9.9,
+              "z": 1.768,
+              "ry": 10.3889,
+              "sx": 0.598,
+              "sy": 0.825
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "wrack_ledge21-asset",
+            "instance": "wrack_ledge2"
+          }
+        ]
+      },
+      {
+        "id": "objective",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.05,
+              "z": -2.04
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "objective-asset",
+            "instance": "mail_cage"
+          }
+        ]
+      },
+      {
+        "id": "west-bank23",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.3057,
+              "z": -2.843,
+              "ry": 89.5067,
+              "sx": 0.9821,
+              "sy": 0.8928
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank23-asset",
+            "instance": "wrack_ledge"
+          }
+        ]
+      },
+      {
+        "id": "west-bank24",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.3556,
+              "z": -0.83,
+              "ry": 97.9294,
+              "sx": 0.9821,
+              "sy": 0.8936
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank24-asset",
+            "instance": "wrack_ledge1"
+          }
+        ]
+      },
+      {
+        "id": "west-bank25",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.6657,
+              "z": 1.183,
+              "ry": 83.8829,
+              "sx": 0.9821,
+              "sy": 0.76
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank25-asset",
+            "instance": "wrack_ledge1"
+          }
+        ]
+      },
+      {
+        "id": "west-bank26",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.2449,
+              "z": 4.9,
+              "ry": 80.7419,
+              "sx": 0.2439,
+              "sy": 1.0703
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank26-asset",
+            "instance": "wrack_ledge2"
+          }
+        ]
+      },
+      {
+        "id": "east-bank27",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.5084,
+              "z": -2.498,
+              "ry": 86.6891,
+              "sx": 1.3171,
+              "sy": 0.996
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank27-asset",
+            "instance": "wrack_ledge1"
+          }
+        ]
+      },
+      {
+        "id": "east-bank28",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.2718,
+              "z": 2.274,
+              "ry": 81.6969,
+              "sx": 0.9366,
+              "sy": 0.9389
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank28-asset",
+            "instance": "wrack_ledge2"
+          }
+        ]
+      },
+      {
+        "id": "east-bank29",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.2216,
+              "z": 4.194,
+              "ry": 84.5038,
+              "sx": 0.9366,
+              "sy": 0.9787
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank29-asset",
+            "instance": "wrack_ledge2"
+          }
+        ]
+      },
+      {
+        "id": "west-wrack1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.1552,
+              "z": -1.108,
+              "ry": 3.72,
+              "sx": 1.229,
+              "sy": 1.229,
+              "sz": 1.229
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-wrack1-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "west-wrack2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.6687,
+              "z": 0.711,
+              "ry": 108.633,
+              "sx": 0.626,
+              "sy": 0.626,
+              "sz": 0.626
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-wrack2-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "west-wrack3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.7075,
+              "z": 0.368,
+              "ry": 108.347,
+              "sx": 0.681,
+              "sy": 0.681,
+              "sz": 0.681
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-wrack3-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "west-wrack4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -8.6982,
+              "z": 0.573,
+              "ry": 93.897,
+              "sx": 0.825,
+              "sy": 0.825,
+              "sz": 0.825
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-wrack4-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "west-wrack5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -7.5295,
+              "z": 1.029,
+              "ry": 100.509,
+              "sx": 0.85,
+              "sy": 0.85,
+              "sz": 0.85
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-wrack5-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "west-wrack6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -8.0163,
+              "z": -0.751,
+              "ry": -85.17,
+              "sx": 0.681,
+              "sy": 0.681,
+              "sz": 0.681
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-wrack6-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "west-wrack7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.7896,
+              "z": 0.08,
+              "ry": 147.593,
+              "sx": 1.173,
+              "sy": 1.173,
+              "sz": 1.173
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-wrack7-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "west-wrack8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.141,
+              "z": -0.33,
+              "ry": -144.53,
+              "sx": 0.988,
+              "sy": 0.988,
+              "sz": 0.988
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-wrack8-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "west-wrack9",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.8713,
+              "z": -1.009,
+              "ry": 32.113,
+              "sx": 0.787,
+              "sy": 0.787,
+              "sz": 0.787
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-wrack9-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "west-wrack10",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.8277,
+              "z": 0.505,
+              "ry": -33.032,
+              "sx": 0.597,
+              "sy": 0.597,
+              "sz": 0.597
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-wrack10-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "west-wrack11",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -8.9814,
+              "z": -0.449,
+              "ry": 113.169,
+              "sx": 0.428,
+              "sy": 0.428,
+              "sz": 0.428
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-wrack11-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "west-wrack12",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -7.2312,
+              "z": -0.082,
+              "ry": 41.455,
+              "sx": 0.694,
+              "sy": 0.694,
+              "sz": 0.694
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-wrack12-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "shell-bank1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.9062,
+              "z": 1.92,
+              "ry": -92.599,
+              "sx": 0.49,
+              "sy": 0.49,
+              "sz": 0.49
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "shell-bank1-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "shell-bank2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.5741,
+              "z": 2.418,
+              "ry": -56.464,
+              "sx": 0.619,
+              "sy": 0.619,
+              "sz": 0.619
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "shell-bank2-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "shell-bank3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.9101,
+              "z": 2.764,
+              "ry": -94.514,
+              "sx": 0.905,
+              "sy": 0.905,
+              "sz": 0.905
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "shell-bank3-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "shell-bank4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.7317,
+              "z": 2.613,
+              "ry": 71.832,
+              "sx": 0.559,
+              "sy": 0.559,
+              "sz": 0.559
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "shell-bank4-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "shell-bank5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.9571,
+              "z": 1.502,
+              "ry": -112.906,
+              "sx": 1.159,
+              "sy": 1.159,
+              "sz": 1.159
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "shell-bank5-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "shell-bank6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.1807,
+              "z": 1.547,
+              "ry": 72.754,
+              "sx": 0.858,
+              "sy": 0.858,
+              "sz": 0.858
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "shell-bank6-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "shell-bank7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.6759,
+              "z": 2.575,
+              "ry": -95.249,
+              "sx": 0.717,
+              "sy": 0.717,
+              "sz": 0.717
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "shell-bank7-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "shell-bank8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.3815,
+              "z": 3.303,
+              "ry": -37.58,
+              "sx": 0.45,
+              "sy": 0.45,
+              "sz": 0.45
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "shell-bank8-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "high-shingle1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 6.2836,
+              "z": -1.717,
+              "ry": -11.418,
+              "sx": 0.692,
+              "sy": 0.692,
+              "sz": 0.692
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shingle1-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "high-shingle2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 8.5303,
+              "z": -2.255,
+              "ry": 62.559,
+              "sx": 0.653,
+              "sy": 0.653,
+              "sz": 0.653
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shingle2-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "high-shingle3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 6.9292,
+              "z": -2.346,
+              "ry": 12.382,
+              "sx": 0.732,
+              "sy": 0.732,
+              "sz": 0.732
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shingle3-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "high-shingle4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 9.3597,
+              "z": -2.45,
+              "ry": -98.744,
+              "sx": 0.601,
+              "sy": 0.601,
+              "sz": 0.601
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shingle4-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      },
+      {
+        "id": "high-shingle5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 7.3012,
+              "z": -1.563,
+              "ry": 155.836,
+              "sx": 0.641,
+              "sy": 0.641,
+              "sz": 0.641
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shingle5-asset",
+            "instance": "salt_scrub"
+          }
+        ]
+      }
+    ]
+  }
+}

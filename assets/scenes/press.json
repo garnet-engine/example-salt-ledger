@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "root": {
+    "id": "press",
+    "children": [
+      {
+        "id": "foot",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.19,
+              "sx": 1.56,
+              "sy": 0.38,
+              "sz": 1.12
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rail0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.54,
+              "y": 1.24,
+              "sx": 0.17,
+              "sy": 2.11,
+              "sz": 0.23
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rail1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.54,
+              "y": 1.24,
+              "sx": 0.17,
+              "sy": 2.11,
+              "sz": 0.23
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "crosshead",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 2.21,
+              "sx": 1.51,
+              "sy": 0.24,
+              "sz": 0.49
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "piston",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.98,
+              "sx": 0.17,
+              "sy": 1.14,
+              "sz": 0.17
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "steel"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stamp",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.88,
+              "sx": 0.86,
+              "sy": 0.28,
+              "sz": 0.59
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 1.54,
+          "depth": 0.97
+        }
+      }
+    ]
+  }
+}

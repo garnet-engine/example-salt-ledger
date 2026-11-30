@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "root": {
+    "id": "balcony",
+    "children": [
+      {
+        "id": "platform",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "sx": 1.69,
+              "sy": 0.1,
+              "sz": 0.63
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rail0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.72,
+              "y": 0.05,
+              "z": 0.29,
+              "sx": 0.02,
+              "sy": 0.49,
+              "sz": 0.02
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rail1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.54,
+              "y": 0.05,
+              "z": 0.29,
+              "sx": 0.02,
+              "sy": 0.49,
+              "sz": 0.02
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rail2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.36,
+              "y": 0.05,
+              "z": 0.29,
+              "sx": 0.02,
+              "sy": 0.49,
+              "sz": 0.02
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rail3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.17999999999999994,
+              "y": 0.05,
+              "z": 0.29,
+              "sx": 0.02,
+              "sy": 0.49,
+              "sz": 0.02
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rail4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.05,
+              "z": 0.29,
+              "sx": 0.02,
+              "sy": 0.49,
+              "sz": 0.02
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rail5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.17999999999999994,
+              "y": 0.05,
+              "z": 0.29,
+              "sx": 0.02,
+              "sy": 0.49,
+              "sz": 0.02
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rail6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.3600000000000001,
+              "y": 0.05,
+              "z": 0.29,
+              "sx": 0.02,
+              "sy": 0.49,
+              "sz": 0.02
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rail7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.54,
+              "y": 0.05,
+              "z": 0.29,
+              "sx": 0.02,
+              "sy": 0.49,
+              "sz": 0.02
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rail8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.72,
+              "y": 0.05,
+              "z": 0.29,
+              "sx": 0.02,
+              "sy": 0.49,
+              "sz": 0.02
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "handrail",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.54,
+              "z": 0.29,
+              "sx": 1.69,
+              "sy": 0.055,
+              "sz": 0.058
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "brace0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.66,
+              "y": -0.21,
+              "sx": 0.095,
+              "sy": 0.095,
+              "sz": 0.67,
+              "rx": -37
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "brace1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.66,
+              "y": -0.21,
+              "sx": 0.095,
+              "sy": 0.095,
+              "sz": 0.67,
+              "rx": -37
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "root": {
+    "id": "cargo",
+    "children": [
+      {
+        "id": "case",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.32,
+              "sx": 0.94,
+              "sy": 0.64,
+              "sz": 0.75
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "teal"
+            }
+          }
+        ]
+      },
+      {
+        "id": "strap0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.35,
+              "y": 0.33,
+              "sx": 0.065,
+              "sy": 0.68,
+              "sz": 0.78
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "strap1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.35,
+              "y": 0.33,
+              "sx": 0.065,
+              "sy": 0.68,
+              "sz": 0.78
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "label",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.35,
+              "z": 0.385,
+              "sx": 0.3,
+              "sy": 0.2,
+              "sz": 0.015
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "canvas"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 1.06,
+          "depth": 0.85
+        }
+      }
+    ]
+  }
+}

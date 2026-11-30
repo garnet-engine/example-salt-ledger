@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "root": {
+    "id": "tide_skiff",
+    "children": [
+      {
+        "id": "hull",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {}
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "skiff_hull",
+              "material": "teal"
+            }
+          }
+        ]
+      },
+      {
+        "id": "keel",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.08,
+              "sx": 2.53,
+              "sy": 0.11,
+              "sz": 0.17
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "thwart0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.77,
+              "y": 0.4,
+              "sx": 0.24,
+              "sy": 0.07,
+              "sz": 0.76
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "thwart1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.02,
+              "y": 0.4,
+              "sx": 0.24,
+              "sy": 0.07,
+              "sz": 0.76
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "thwart2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.76,
+              "y": 0.4,
+              "sx": 0.24,
+              "sy": 0.07,
+              "sz": 0.76
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "oar0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.24,
+              "y": 0.53,
+              "z": 0.25,
+              "ry": 12,
+              "sx": 1.73,
+              "sy": 0.052,
+              "sz": 0.065
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "oar1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.24,
+              "y": 0.53,
+              "z": 0.37,
+              "ry": 12,
+              "sx": 1.73,
+              "sy": 0.052,
+              "sz": 0.065
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "oarblade0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.7,
+              "y": 0.53,
+              "z": 0.05,
+              "ry": 12,
+              "sx": 0.42,
+              "sy": 0.045,
+              "sz": 0.16
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "cream"
+            }
+          }
+        ]
+      },
+      {
+        "id": "oarblade1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.7,
+              "y": 0.53,
+              "z": 0.17,
+              "ry": 12,
+              "sx": 0.42,
+              "sy": 0.045,
+              "sz": 0.16
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "cream"
+            }
+          }
+        ]
+      },
+      {
+        "id": "lantern",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.23,
+              "y": 0.45,
+              "sx": 0.34,
+              "sy": 0.34,
+              "sz": 0.34
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "lantern-asset",
+            "instance": "lamp"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "root": {"id": "market",
+   "children": [
+    {"id": "awning",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {}}
+    ],
+     "children": [
+      {"id": "awning-assembly",
+       "instance": "canopy"}
+    ]},
+    {"id": "display",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"sx": 0.89, "sy": 0.89, "sz": 0.89}}
+    ],
+     "children": [
+      {"id": "display-assembly",
+       "instance": "glazeware"}
+    ]},
+    {"id": "jar",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.13, "z": 0.51, "sx": 0.75, "sy": 0.75, "sz": 0.75}}
+    ],
+     "children": [
+      {"id": "jar-assembly",
+       "instance": "pot"}
+    ]}
+  ]}
+}

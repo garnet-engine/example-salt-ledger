@@ -1,0 +1,380 @@
+{
+  "version": 1,
+  "root": {
+    "id": "sluice_arch",
+    "children": [
+      {
+        "id": "stone0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.87,
+              "y": 1.72,
+              "rz": -90,
+              "sx": 0.49,
+              "sy": 0.67,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stone1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.8063,
+              "y": 2.204,
+              "rz": -75,
+              "sx": 0.49,
+              "sy": 0.67,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stone2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.6195,
+              "y": 2.655,
+              "rz": -60,
+              "sx": 0.49,
+              "sy": 0.67,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stone3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.3223,
+              "y": 3.0423,
+              "rz": -45,
+              "sx": 0.49,
+              "sy": 0.67,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stone4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.935,
+              "y": 3.3395,
+              "rz": -30,
+              "sx": 0.49,
+              "sy": 0.67,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stone5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.484,
+              "y": 3.5263,
+              "rz": -15,
+              "sx": 0.49,
+              "sy": 0.67,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stone6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.0,
+              "y": 3.59,
+              "sx": 0.49,
+              "sy": 0.67,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stone7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.484,
+              "y": 3.5263,
+              "rz": 15,
+              "sx": 0.49,
+              "sy": 0.67,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stone8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.935,
+              "y": 3.3395,
+              "rz": 30,
+              "sx": 0.49,
+              "sy": 0.67,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stone9",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.3223,
+              "y": 3.0423,
+              "rz": 45,
+              "sx": 0.49,
+              "sy": 0.67,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stone10",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.6195,
+              "y": 2.655,
+              "rz": 60,
+              "sx": 0.49,
+              "sy": 0.67,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stone11",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.8063,
+              "y": 2.204,
+              "rz": 75,
+              "sx": 0.49,
+              "sy": 0.67,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stone12",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.87,
+              "y": 1.72,
+              "rz": 90,
+              "sx": 0.49,
+              "sy": 0.67,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "pillar0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.87,
+              "y": 0.91,
+              "sx": 0.68,
+              "sy": 1.88,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brick"
+            }
+          }
+        ]
+      },
+      {
+        "id": "pillar1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.87,
+              "y": 0.91,
+              "sx": 0.68,
+              "sy": 1.88,
+              "sz": 0.82
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brick"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

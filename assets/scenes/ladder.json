@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "root": {
+    "id": "ladder",
+    "children": [
+      {
+        "id": "stringer0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.39,
+              "y": 1.6,
+              "sx": 0.1,
+              "sy": 3.2,
+              "sz": 0.14
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stringer1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.39,
+              "y": 1.6,
+              "sx": 0.1,
+              "sy": 3.2,
+              "sz": 0.14
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rung0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.19,
+              "z": 0.032,
+              "sx": 0.77,
+              "sy": 0.068,
+              "sz": 0.11
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rung1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.49,
+              "z": 0.032,
+              "sx": 0.77,
+              "sy": 0.068,
+              "sz": 0.11
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rung2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.79,
+              "z": 0.032,
+              "sx": 0.77,
+              "sy": 0.068,
+              "sz": 0.11
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rung3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 1.09,
+              "z": 0.032,
+              "sx": 0.77,
+              "sy": 0.068,
+              "sz": 0.11
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rung4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 1.39,
+              "z": 0.032,
+              "sx": 0.77,
+              "sy": 0.068,
+              "sz": 0.11
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rung5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 1.69,
+              "z": 0.032,
+              "sx": 0.77,
+              "sy": 0.068,
+              "sz": 0.11
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rung6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 1.99,
+              "z": 0.032,
+              "sx": 0.77,
+              "sy": 0.068,
+              "sz": 0.11
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rung7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 2.29,
+              "z": 0.032,
+              "sx": 0.77,
+              "sy": 0.068,
+              "sz": 0.11
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rung8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 2.59,
+              "z": 0.032,
+              "sx": 0.77,
+              "sy": 0.068,
+              "sz": 0.11
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rung9",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 2.89,
+              "z": 0.032,
+              "sx": 0.77,
+              "sy": 0.068,
+              "sz": 0.11
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

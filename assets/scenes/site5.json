@@ -1,0 +1,788 @@
+{
+  "version": 1,
+  "root": {
+    "id": "site5",
+    "children": [
+      {
+        "id": "placed0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.87,
+              "z": -1.22
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed0-assembly",
+            "instance": "gauge_station"
+          }
+        ]
+      },
+      {
+        "id": "placed1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.77,
+              "z": -1.9,
+              "ry": 7.2307
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed1-assembly",
+            "instance": "balance"
+          }
+        ]
+      },
+      {
+        "id": "placed2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.37,
+              "z": -0.41,
+              "ry": 7.8151
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed2-assembly",
+            "instance": "post"
+          }
+        ]
+      },
+      {
+        "id": "placed3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.49,
+              "z": -1.1,
+              "ry": 1.2147
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed3-assembly",
+            "instance": "scope"
+          }
+        ]
+      },
+      {
+        "id": "placed4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.42,
+              "z": -1.55,
+              "ry": -6.5031
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed4-assembly",
+            "instance": "bench"
+          }
+        ]
+      },
+      {
+        "id": "placed5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.68,
+              "z": 1.73,
+              "ry": -8.2391
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed5-assembly",
+            "instance": "drain"
+          }
+        ]
+      },
+      {
+        "id": "placed6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.91,
+              "z": -1.48,
+              "ry": -2.4007
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed6-assembly",
+            "instance": "sail"
+          }
+        ]
+      },
+      {
+        "id": "feature6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.9,
+              "z": -5.8,
+              "sx": 1.14,
+              "sy": 1.14,
+              "sz": 1.14
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "feature6-assembly",
+            "instance": "observatory"
+          }
+        ]
+      },
+      {
+        "id": "court_rail8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -9.2775,
+              "z": 1.1,
+              "sx": 1.1495
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "court_rail8-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "court_rail9",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.9325,
+              "z": 1.1,
+              "sx": 1.1495
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "court_rail9-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "court_rail10",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.155,
+              "z": 0.725,
+              "ry": 31.7921,
+              "sx": 0.6978
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "court_rail10-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "court_rail11",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.145,
+              "z": -0.195,
+              "ry": 53.3832,
+              "sx": 0.6657
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "court_rail11-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "court_rail12",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.23,
+              "z": 3.95,
+              "ry": 90.0,
+              "sx": 0.7843
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "court_rail12-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "court_rail13",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.56,
+              "z": 2.595,
+              "ry": 39.6369,
+              "sx": 0.853
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "court_rail13-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "court_rail14",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.79,
+              "z": 2.04,
+              "sx": 1.0784
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "court_rail14-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "court_rail15",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.85,
+              "z": -1.63,
+              "ry": -90.0,
+              "sx": 0.7549
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "court_rail15-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "court_rail16",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.85,
+              "z": -0.86,
+              "sx": 0.9804
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "court_rail16-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "court_rail17",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.515,
+              "z": -0.29,
+              "ry": -40.6013,
+              "sx": 0.8587
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "court_rail17-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "court_rail18",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 7.285,
+              "z": 0.28,
+              "sx": 1.0833
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "court_rail18-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "house0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -9.4,
+              "z": -4.95,
+              "ry": 13
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 3.57,
+              "depth": 2.6
+            }
+          },
+          {
+            "type": "frontage",
+            "version": 1,
+            "values": {
+              "width": 3.48,
+              "height": 3.75,
+              "face": 11
+            }
+          }
+        ]
+      },
+      {
+        "id": "house1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.75,
+              "z": -3.98,
+              "ry": 4
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 3.9899999999999998,
+              "depth": 2.6
+            }
+          },
+          {
+            "type": "frontage",
+            "version": 1,
+            "values": {
+              "width": 3.9,
+              "height": 3.65,
+              "face": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "house2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 6.37,
+              "z": -5.18,
+              "ry": -15
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 3.1799999999999997,
+              "depth": 2.6
+            }
+          },
+          {
+            "type": "frontage",
+            "version": 1,
+            "values": {
+              "width": 3.09,
+              "height": 3.14,
+              "face": 10
+            }
+          }
+        ]
+      },
+      {
+        "id": "house3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.43,
+              "z": -6.32,
+              "ry": -25
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 3.1999999999999997,
+              "depth": 2.6
+            }
+          },
+          {
+            "type": "frontage",
+            "version": 1,
+            "values": {
+              "width": 3.11,
+              "height": 3.45,
+              "face": 11
+            }
+          }
+        ]
+      },
+      {
+        "id": "west-bank23",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": -2.9767,
+              "ry": 90,
+              "sx": 0.852,
+              "sy": 0.8806
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank23-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "west-bank24",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": -1.23,
+              "ry": 90,
+              "sx": 0.852,
+              "sy": 0.6946
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank24-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "west-bank25",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": 0.5167,
+              "ry": 90,
+              "sx": 0.852,
+              "sy": 0.7632
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank25-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "west-bank26",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": 4.5,
+              "ry": 90,
+              "sx": 0.6341,
+              "sy": 0.8295
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank26-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "east-bank27",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": -2.7075,
+              "ry": 90,
+              "sx": 1.1146,
+              "sy": 0.6474
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank27-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "east-bank28",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": -0.4225,
+              "ry": 90,
+              "sx": 1.1146,
+              "sy": 0.8592
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank28-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "east-bank29",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": 4.165,
+              "ry": 90,
+              "sx": 0.961,
+              "sy": 1.0589
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank29-asset",
+            "instance": "court_rail"
+          }
+        ]
+      },
+      {
+        "id": "staff-terrace1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.3399,
+              "z": 0.3568,
+              "ry": 11.8188,
+              "sx": 0.7533,
+              "sy": 0.7533,
+              "sz": 0.7533
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "staff-terrace1-asset",
+            "instance": "surveyor_pocket"
+          }
+        ]
+      },
+      {
+        "id": "staff-terrace2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.3706,
+              "z": -0.9215,
+              "ry": 14.7174,
+              "sx": 1.0717,
+              "sy": 1.0717,
+              "sz": 1.0717
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "staff-terrace2-asset",
+            "instance": "surveyor_pocket"
+          }
+        ]
+      },
+      {
+        "id": "gauge-court1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 7.5744,
+              "z": -1.8579,
+              "ry": -7.5872,
+              "sx": 0.7934,
+              "sy": 0.7934,
+              "sz": 0.7934
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "gauge-court1-asset",
+            "instance": "surveyor_pocket"
+          }
+        ]
+      },
+      {
+        "id": "gauge-court2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.4463,
+              "z": -1.9257,
+              "ry": 11.5438,
+              "sx": 0.8326,
+              "sy": 0.8326,
+              "sz": 0.8326
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "gauge-court2-asset",
+            "instance": "surveyor_pocket"
+          }
+        ]
+      },
+      {
+        "id": "gauge-court3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.8796,
+              "z": -2.0389,
+              "ry": -4.5312,
+              "sx": 0.814,
+              "sy": 0.814,
+              "sz": 0.814
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "gauge-court3-asset",
+            "instance": "surveyor_pocket"
+          }
+        ]
+      }
+    ]
+  }
+}

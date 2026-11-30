@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "root": {
+    "id": "windowbox",
+    "children": [
+      {
+        "id": "box",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.1,
+              "sx": 0.81,
+              "sy": 0.2,
+              "sz": 0.25
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "teal"
+            }
+          }
+        ]
+      },
+      {
+        "id": "lip",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.21,
+              "sx": 0.86,
+              "sy": 0.05,
+              "sz": 0.3
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "leaf0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.33,
+              "y": 0.19,
+              "sx": 0.19,
+              "sy": 0.23,
+              "sz": 0.18
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "fern",
+              "material": "jade"
+            }
+          }
+        ]
+      },
+      {
+        "id": "leaf1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.21000000000000002,
+              "y": 0.19,
+              "sx": 0.19,
+              "sy": 0.23,
+              "sz": 0.18,
+              "ry": 50
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "fern",
+              "material": "jade"
+            }
+          }
+        ]
+      },
+      {
+        "id": "leaf2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.09000000000000002,
+              "y": 0.19,
+              "sx": 0.19,
+              "sy": 0.23,
+              "sz": 0.18,
+              "ry": 100
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "fern",
+              "material": "jade"
+            }
+          }
+        ]
+      },
+      {
+        "id": "leaf3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.02999999999999997,
+              "y": 0.19,
+              "sx": 0.19,
+              "sy": 0.23,
+              "sz": 0.18,
+              "ry": 150
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "fern",
+              "material": "jade"
+            }
+          }
+        ]
+      },
+      {
+        "id": "leaf4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.14999999999999997,
+              "y": 0.19,
+              "sx": 0.19,
+              "sy": 0.23,
+              "sz": 0.18,
+              "ry": 200
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "fern",
+              "material": "jade"
+            }
+          }
+        ]
+      },
+      {
+        "id": "leaf5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.26999999999999996,
+              "y": 0.19,
+              "sx": 0.19,
+              "sy": 0.23,
+              "sz": 0.18,
+              "ry": 250
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "fern",
+              "material": "jade"
+            }
+          }
+        ]
+      },
+      {
+        "id": "leaf6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.38999999999999996,
+              "y": 0.19,
+              "sx": 0.19,
+              "sy": 0.23,
+              "sz": 0.18,
+              "ry": 300
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "fern",
+              "material": "jade"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

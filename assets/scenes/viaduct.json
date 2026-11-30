@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "root": {"id": "viaduct",
+   "children": [
+    {"id": "pier0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -4.4, "y": 1.71, "sx": 0.75, "sy": 3.45, "sz": 0.9}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "limestone"}}
+    ]},
+    {"id": "pier1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -2.2, "y": 1.71, "sx": 0.75, "sy": 3.45, "sz": 0.9}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "limestone"}}
+    ]},
+    {"id": "pier2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 1.71, "sx": 0.75, "sy": 3.45, "sz": 0.9}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "limestone"}}
+    ]},
+    {"id": "pier3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 2.2, "y": 1.71, "sx": 0.75, "sy": 3.45, "sz": 0.9}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "limestone"}}
+    ]},
+    {"id": "pier4",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 4.4, "y": 1.71, "sx": 0.75, "sy": 3.45, "sz": 0.9}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "limestone"}}
+    ]},
+    {"id": "deck",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 3.5, "sx": 10.0, "sy": 0.3, "sz": 1.37}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "slate"}}
+    ]},
+    {"id": "corbel0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -4.4, "y": 3.14, "sx": 1.42, "sy": 0.38, "sz": 1.15}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "limestone"}}
+    ]},
+    {"id": "corbel1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -2.2, "y": 3.14, "sx": 1.42, "sy": 0.38, "sz": 1.15}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "limestone"}}
+    ]},
+    {"id": "corbel2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 3.14, "sx": 1.42, "sy": 0.38, "sz": 1.15}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "limestone"}}
+    ]},
+    {"id": "corbel3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 2.2, "y": 3.14, "sx": 1.42, "sy": 0.38, "sz": 1.15}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "limestone"}}
+    ]},
+    {"id": "corbel4",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 4.4, "y": 3.14, "sx": 1.42, "sy": 0.38, "sz": 1.15}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "limestone"}}
+    ]},
+    {"id": "pile0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -4.5, "y": 3.66, "z": 0.56, "sx": 0.47, "sy": 0.47, "sz": 0.47}}
+    ],
+     "children": [
+      {"id": "pile0-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "pile1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -3.5, "y": 3.66, "z": 0.56, "sx": 0.47, "sy": 0.47, "sz": 0.47}}
+    ],
+     "children": [
+      {"id": "pile1-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "pile2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -2.5, "y": 3.66, "z": 0.56, "sx": 0.47, "sy": 0.47, "sz": 0.47}}
+    ],
+     "children": [
+      {"id": "pile2-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "pile3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -1.5, "y": 3.66, "z": 0.56, "sx": 0.47, "sy": 0.47, "sz": 0.47}}
+    ],
+     "children": [
+      {"id": "pile3-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "pile4",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.5, "y": 3.66, "z": 0.56, "sx": 0.47, "sy": 0.47, "sz": 0.47}}
+    ],
+     "children": [
+      {"id": "pile4-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "pile5",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.5, "y": 3.66, "z": 0.56, "sx": 0.47, "sy": 0.47, "sz": 0.47}}
+    ],
+     "children": [
+      {"id": "pile5-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "pile6",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.5, "y": 3.66, "z": 0.56, "sx": 0.47, "sy": 0.47, "sz": 0.47}}
+    ],
+     "children": [
+      {"id": "pile6-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "pile7",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 2.5, "y": 3.66, "z": 0.56, "sx": 0.47, "sy": 0.47, "sz": 0.47}}
+    ],
+     "children": [
+      {"id": "pile7-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "pile8",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 3.5, "y": 3.66, "z": 0.56, "sx": 0.47, "sy": 0.47, "sz": 0.47}}
+    ],
+     "children": [
+      {"id": "pile8-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "pile9",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 4.5, "y": 3.66, "z": 0.56, "sx": 0.47, "sy": 0.47, "sz": 0.47}}
+    ],
+     "children": [
+      {"id": "pile9-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "handrail",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 4.16, "z": 0.56, "sx": 9.56, "sy": 0.055, "sz": 0.055}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "iron"}}
+    ]}
+  ]}
+}

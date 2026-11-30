@@ -1,0 +1,786 @@
+{
+  "version": 1,
+  "root": {
+    "id": "field_hedge2",
+    "children": [
+      {
+        "id": "foot0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.0354,
+              "y": -0.11,
+              "z": -0.2961,
+              "ry": 16.555,
+              "sx": 0.439,
+              "sy": 0.466,
+              "sz": 0.3721
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "chalk0",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stem0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.8644,
+              "y": 0.04,
+              "z": -0.2211,
+              "rz": 3,
+              "sx": 0.069,
+              "sy": 0.99,
+              "sz": 0.075,
+              "ry": 17.608
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray0-0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.2623,
+              "y": 0.86,
+              "z": -0.021,
+              "ry": -32.007,
+              "sx": 1.053,
+              "sy": 0.729
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf0"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray0-1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.562,
+              "y": 0.86,
+              "z": -0.1976,
+              "ry": 37.349,
+              "sx": 0.715,
+              "sy": 0.913
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf0"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray0-2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.2634,
+              "y": 0.86,
+              "z": -0.2317,
+              "ry": 19.671,
+              "sx": 0.721,
+              "sy": 1.502
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf0"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.6256,
+              "y": -0.11,
+              "z": -0.2097,
+              "ry": 53.811,
+              "sx": 0.435,
+              "sy": 0.378,
+              "sz": 0.3689
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "chalk1",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stem1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.4705,
+              "y": 0.04,
+              "z": -0.3418,
+              "rz": 7,
+              "sx": 0.072,
+              "sy": 0.685,
+              "sz": 0.075,
+              "ry": 4.728
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray1-0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.0613,
+              "y": 1.02,
+              "z": 0.0133,
+              "ry": 51.629,
+              "sx": 1.16,
+              "sy": 0.841
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray1-1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.9899,
+              "y": 1.02,
+              "z": -0.1429,
+              "ry": 47.521,
+              "sx": 0.954,
+              "sy": 0.976
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray1-2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.8103,
+              "y": 1.02,
+              "z": -0.3413,
+              "ry": 6.277,
+              "sx": 1.152,
+              "sy": 0.686
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.0067,
+              "y": -0.11,
+              "z": -0.1673,
+              "ry": -3.934,
+              "sx": 0.521,
+              "sy": 0.427,
+              "sz": 0.4028
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "chalk2",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stem2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.0033,
+              "y": 0.04,
+              "z": -0.0449,
+              "rz": -5,
+              "sx": 0.05,
+              "sy": 0.866,
+              "sz": 0.075,
+              "ry": -28.773
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray2-0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.7456,
+              "y": 1.18,
+              "z": -0.0766,
+              "ry": 11.571,
+              "sx": 0.96,
+              "sy": 0.746
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf0"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray2-1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.4606,
+              "y": 1.18,
+              "z": -0.1507,
+              "ry": 10.076,
+              "sx": 1.097,
+              "sy": 1.35
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf0"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray2-2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.4825,
+              "y": 1.18,
+              "z": 0.1456,
+              "ry": 110.06,
+              "sx": 0.948,
+              "sy": 1.274
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf0"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.1866,
+              "y": -0.11,
+              "z": 0.1212,
+              "ry": -50.072,
+              "sx": 0.507,
+              "sy": 0.369,
+              "sz": 0.441
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "chalk0",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stem3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.0182,
+              "y": 0.04,
+              "z": -0.0152,
+              "rz": -7,
+              "sx": 0.048,
+              "sy": 0.583,
+              "sz": 0.075,
+              "ry": -29.277
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray3-0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.171,
+              "y": 0.86,
+              "z": 0.2294,
+              "ry": -22.523,
+              "sx": 0.677,
+              "sy": 1.152
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray3-1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.0964,
+              "y": 0.86,
+              "z": 0.1118,
+              "ry": -1.226,
+              "sx": 0.817,
+              "sy": 1.101
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray3-2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.1395,
+              "y": 0.86,
+              "z": -0.0228,
+              "ry": 76.744,
+              "sx": 0.907,
+              "sy": 1.59
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.4689,
+              "y": -0.11,
+              "z": 0.0622,
+              "ry": 13.784,
+              "sx": 0.488,
+              "sy": 0.343,
+              "sz": 0.4303
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "chalk1",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stem4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.3203,
+              "y": 0.04,
+              "z": 0.0881,
+              "rz": 6,
+              "sx": 0.065,
+              "sy": 0.886,
+              "sz": 0.075,
+              "ry": 11.622
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray4-0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.2139,
+              "y": 1.02,
+              "z": -0.0357,
+              "ry": 46.227,
+              "sx": 0.93,
+              "sy": 0.79
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf0"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray4-1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.0181,
+              "y": 1.02,
+              "z": 0.0235,
+              "ry": -26.595,
+              "sx": 1.147,
+              "sy": 1.294
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf0"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray4-2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.2454,
+              "y": 1.02,
+              "z": 0.1223,
+              "ry": 21.3,
+              "sx": 1.057,
+              "sy": 1.415
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf0"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.0205,
+              "y": -0.11,
+              "z": -0.048,
+              "ry": -47.034,
+              "sx": 0.367,
+              "sy": 0.287,
+              "sz": 0.4442
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "chalk2",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "stem5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.9102,
+              "y": 0.04,
+              "z": 0.1686,
+              "rz": 14,
+              "sx": 0.081,
+              "sy": 0.524,
+              "sz": 0.075,
+              "ry": -2.745
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray5-0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.7352,
+              "y": 1.18,
+              "z": 0.0363,
+              "ry": 29.547,
+              "sx": 0.739,
+              "sy": 0.821
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray5-1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.5001,
+              "y": 1.18,
+              "z": 0.0849,
+              "ry": -22.02,
+              "sx": 0.845,
+              "sy": 1.285
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spray5-2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.5078,
+              "y": 1.18,
+              "z": -0.008,
+              "ry": 66.902,
+              "sx": 1.007,
+              "sy": 1.292
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "spray",
+              "material": "leaf1"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 2.24,
+          "depth": 0.68
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "root": {
+    "id": "surveyor_pocket",
+    "children": [
+      {
+        "id": "desk",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.44,
+              "z": -0.12,
+              "ry": 12,
+              "sx": 0.7,
+              "sy": 0.7,
+              "sz": 0.7
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "desk-asset",
+            "instance": "scope"
+          }
+        ]
+      },
+      {
+        "id": "bench",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.42,
+              "z": 0.07,
+              "ry": -8,
+              "sx": 0.66,
+              "sy": 0.66,
+              "sz": 0.66
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "bench-asset",
+            "instance": "bench"
+          }
+        ]
+      },
+      {
+        "id": "jug",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.27,
+              "y": 0.44,
+              "z": 0.05,
+              "sx": 0.47,
+              "sy": 0.47,
+              "sz": 0.47
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "jug-asset",
+            "instance": "pitcher"
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 1.62,
+          "depth": 0.83
+        }
+      }
+    ]
+  }
+}

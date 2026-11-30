@@ -1,0 +1,791 @@
+{
+  "version": 1,
+  "root": {
+    "id": "site3",
+    "children": [
+      {
+        "id": "placed0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.48,
+              "z": -1.65
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed0-assembly",
+            "instance": "glazeware"
+          }
+        ]
+      },
+      {
+        "id": "placed1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.55,
+              "z": -1.45,
+              "ry": 7.2307
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed1-assembly",
+            "instance": "kiln"
+          }
+        ]
+      },
+      {
+        "id": "placed2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.9,
+              "z": -2.58,
+              "ry": 7.8151
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed2-assembly",
+            "instance": "market"
+          }
+        ]
+      },
+      {
+        "id": "placed3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.9,
+              "z": -0.77,
+              "ry": 1.2147
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed3-assembly",
+            "instance": "glazeware"
+          }
+        ]
+      },
+      {
+        "id": "placed4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.94,
+              "z": -1.86,
+              "ry": -6.5031
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed4-assembly",
+            "instance": "pot"
+          }
+        ]
+      },
+      {
+        "id": "placed5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.31,
+              "z": 0.1,
+              "ry": -8.2391
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed5-assembly",
+            "instance": "drain"
+          }
+        ]
+      },
+      {
+        "id": "placed6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.6,
+              "z": -1.32,
+              "ry": -2.4007
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed6-assembly",
+            "instance": "pipe"
+          }
+        ]
+      },
+      {
+        "id": "placed7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.9,
+              "z": 4.13,
+              "ry": 5.6436
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed7-assembly",
+            "instance": "parcel_cart"
+          }
+        ]
+      },
+      {
+        "id": "feature4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4,
+              "z": -5.5,
+              "sx": 1.15,
+              "sy": 1.15,
+              "sz": 1.15
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "feature4-assembly",
+            "instance": "furnace_bank"
+          }
+        ]
+      },
+      {
+        "id": "tile_rack9",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -8.35,
+              "z": 1.23,
+              "sx": 1.4216
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "tile_rack9-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "tile_rack10",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.0,
+              "z": 1.275,
+              "ry": -2.8624,
+              "sx": 0.8835
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "tile_rack10-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "tile_rack11",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.565,
+              "z": 2.11,
+              "ry": -55.8935,
+              "sx": 0.9354
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "tile_rack11-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "tile_rack12",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.96,
+              "z": 3.865,
+              "ry": -85.8511,
+              "sx": 0.9486
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "tile_rack12-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "tile_rack13",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.6,
+              "z": -1.735,
+              "ry": -69.7629,
+              "sx": 1.1337
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "tile_rack13-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "tile_rack14",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.825,
+              "z": -0.235,
+              "ry": -26.7038,
+              "sx": 0.9054
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "tile_rack14-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "tile_rack15",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.285,
+              "z": 0.18,
+              "sx": 0.6225
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "tile_rack15-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "tile_rack16",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.225,
+              "z": 4.175,
+              "ry": 76.9384,
+              "sx": 0.629
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "tile_rack16-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "tile_rack17",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.435,
+              "z": 3.55,
+              "sx": 1.0441
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "tile_rack17-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "house0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -9.1,
+              "z": -4.26,
+              "ry": 17
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 4.04,
+              "depth": 2.6
+            }
+          },
+          {
+            "type": "frontage",
+            "version": 1,
+            "values": {
+              "width": 3.95,
+              "height": 2.8,
+              "face": 7
+            }
+          }
+        ]
+      },
+      {
+        "id": "house1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.65,
+              "z": -3.85,
+              "ry": 3
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 4.49,
+              "depth": 2.6
+            }
+          },
+          {
+            "type": "frontage",
+            "version": 1,
+            "values": {
+              "width": 4.4,
+              "height": 3.48,
+              "face": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "house2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.44,
+              "z": -4.93,
+              "ry": -14
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 3.26,
+              "depth": 2.6
+            }
+          },
+          {
+            "type": "frontage",
+            "version": 1,
+            "values": {
+              "width": 3.17,
+              "height": 2.76,
+              "face": 2
+            }
+          }
+        ]
+      },
+      {
+        "id": "house3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 9.12,
+              "z": -5.82,
+              "ry": -32
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 3.82,
+              "depth": 2.6
+            }
+          },
+          {
+            "type": "frontage",
+            "version": 1,
+            "values": {
+              "width": 3.73,
+              "height": 2.59,
+              "face": 9
+            }
+          }
+        ]
+      },
+      {
+        "id": "west-bank22",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": -2.84,
+              "ry": 90,
+              "sx": 0.9854,
+              "sy": 0.8253
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank22-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "west-bank23",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": 1.76,
+              "ry": 90,
+              "sx": 1.1024,
+              "sy": 0.8886
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank23-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "west-bank24",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": 4.02,
+              "ry": 90,
+              "sx": 1.1024,
+              "sy": 0.8856
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank24-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "east-bank25",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": -2.9383,
+              "ry": 90,
+              "sx": 0.8894,
+              "sy": 0.8991
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank25-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "east-bank26",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": -1.115,
+              "ry": 90,
+              "sx": 0.8894,
+              "sy": 0.9923
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank26-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "east-bank27",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": 0.7083,
+              "ry": 90,
+              "sx": 0.8894,
+              "sy": 1.0654
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank27-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "east-bank28",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": 4.615,
+              "ry": 90,
+              "sx": 0.522,
+              "sy": 0.9359
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank28-asset",
+            "instance": "tile_rack"
+          }
+        ]
+      },
+      {
+        "id": "firing-yard1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.194,
+              "z": -1.3935,
+              "ry": -14.8248,
+              "sx": 0.7982,
+              "sy": 0.7982,
+              "sz": 0.7982
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "firing-yard1-asset",
+            "instance": "kiln_pocket"
+          }
+        ]
+      },
+      {
+        "id": "firing-yard2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.647,
+              "z": -1.6565,
+              "ry": 2.544,
+              "sx": 0.7832,
+              "sy": 0.7832,
+              "sz": 0.7832
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "firing-yard2-asset",
+            "instance": "kiln_pocket"
+          }
+        ]
+      },
+      {
+        "id": "firing-yard3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.3862,
+              "z": -1.3791,
+              "ry": 6.6302,
+              "sx": 0.9456,
+              "sy": 0.9456,
+              "sz": 0.9456
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "firing-yard3-asset",
+            "instance": "kiln_pocket"
+          }
+        ]
+      },
+      {
+        "id": "drying-yard1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.0484,
+              "z": 2.3009,
+              "ry": -13.9587,
+              "sx": 0.794,
+              "sy": 0.794,
+              "sz": 0.794
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "drying-yard1-asset",
+            "instance": "kiln_pocket"
+          }
+        ]
+      },
+      {
+        "id": "drying-yard2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -7.2875,
+              "z": 3.3987,
+              "ry": 19.7773,
+              "sx": 0.8404,
+              "sy": 0.8404,
+              "sz": 0.8404
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "drying-yard2-asset",
+            "instance": "kiln_pocket"
+          }
+        ]
+      },
+      {
+        "id": "drying-yard3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.6203,
+              "z": 3.6008,
+              "ry": -3.5761,
+              "sx": 0.7591,
+              "sy": 0.7591,
+              "sz": 0.7591
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "drying-yard3-asset",
+            "instance": "kiln_pocket"
+          }
+        ]
+      }
+    ]
+  }
+}

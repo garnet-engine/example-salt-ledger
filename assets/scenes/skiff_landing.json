@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "root": {
+    "id": "skiff_landing",
+    "children": [
+      {
+        "id": "plank0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.6,
+              "y": 0.08,
+              "sx": 0.215,
+              "sy": 0.13,
+              "sz": 1.07
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "plank1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.36,
+              "y": 0.08,
+              "sx": 0.215,
+              "sy": 0.13,
+              "sz": 1.17
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "plank2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.12,
+              "y": 0.08,
+              "sx": 0.215,
+              "sy": 0.13,
+              "sz": 1.07
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "plank3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.12,
+              "y": 0.08,
+              "sx": 0.215,
+              "sy": 0.13,
+              "sz": 1.17
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "plank4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.36,
+              "y": 0.08,
+              "sx": 0.215,
+              "sy": 0.13,
+              "sz": 1.07
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "plank5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.6,
+              "y": 0.08,
+              "sx": 0.215,
+              "sy": 0.13,
+              "sz": 1.17
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "sternpost",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.69,
+              "y": -0.27,
+              "z": 0.34,
+              "sx": 0.72,
+              "sy": 0.72,
+              "sz": 0.72
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "sternpost-asset",
+            "instance": "bollard"
+          }
+        ]
+      },
+      {
+        "id": "bowpost",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.69,
+              "y": -0.27,
+              "z": 0.34,
+              "sx": 0.68,
+              "sy": 0.68,
+              "sz": 0.68
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "bowpost-asset",
+            "instance": "bollard"
+          }
+        ]
+      }
+    ]
+  }
+}

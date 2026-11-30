@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "root": {"id": "bollard",
+   "components": [{"type": "footprint", "version": 1, "values": {"width": 0.36, "depth": 0.36}}],
+    "children": [
+    {"id": "pile",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"sx": 0.18, "sy": 1.2, "sz": 0.18}},
+      {"type": "surface", "version": 1, "values": {"mesh": "barrel", "material": "driftwood"}}
+    ]},
+    {"id": "hitch0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.63, "sx": 0.2, "sy": 0.063, "sz": 0.2}},
+      {"type": "surface", "version": 1, "values": {"mesh": "band", "material": "rope"}}
+    ]},
+    {"id": "hitch1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.7, "sx": 0.2, "sy": 0.063, "sz": 0.2}},
+      {"type": "surface", "version": 1, "values": {"mesh": "band", "material": "rope"}}
+    ]},
+    {"id": "hitch2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.77, "sx": 0.2, "sy": 0.063, "sz": 0.2}},
+      {"type": "surface", "version": 1, "values": {"mesh": "band", "material": "rope"}}
+    ]},
+    {"id": "hitch3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.84, "sx": 0.2, "sy": 0.063, "sz": 0.2}},
+      {"type": "surface", "version": 1, "values": {"mesh": "band", "material": "rope"}}
+    ]},
+    {"id": "cap",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 1.15, "sx": 0.21, "sy": 0.11, "sz": 0.21}},
+      {"type": "surface", "version": 1, "values": {"mesh": "hat", "material": "copper"}}
+    ]}
+  ]}
+}

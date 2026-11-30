@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "root": {
+    "id": "rack",
+    "children": [
+      {
+        "id": "leg0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.83,
+              "y": 0.69,
+              "z": -0.31,
+              "sx": 0.084,
+              "sy": 1.38,
+              "sz": 0.084
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "leg1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.83,
+              "y": 0.69,
+              "z": -0.31,
+              "sx": 0.084,
+              "sy": 1.38,
+              "sz": 0.084
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "leg2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.83,
+              "y": 0.69,
+              "z": 0.31,
+              "sx": 0.084,
+              "sy": 1.38,
+              "sz": 0.084
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "leg3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.83,
+              "y": 0.69,
+              "z": 0.31,
+              "sx": 0.084,
+              "sy": 1.38,
+              "sz": 0.084
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "shelf0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.18,
+              "sx": 1.79,
+              "sy": 0.1,
+              "sz": 0.74
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "shelf1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.77,
+              "sx": 1.79,
+              "sy": 0.1,
+              "sz": 0.74
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "shelf2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 1.37,
+              "sx": 1.79,
+              "sy": 0.1,
+              "sz": 0.74
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 1.83,
+          "depth": 0.79
+        }
+      }
+    ]
+  }
+}

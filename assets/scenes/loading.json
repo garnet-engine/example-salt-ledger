@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "root": {"id": "loading",
+   "children": [
+    {"id": "crate",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {}}
+    ],
+     "children": [
+      {"id": "crate-assembly",
+       "instance": "cargo"}
+    ]},
+    {"id": "upper",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.06, "y": 0.69, "z": -0.03, "sx": 0.76, "sy": 0.76, "sz": 0.76, "ry": 11.4592}}
+    ],
+     "children": [
+      {"id": "upper-assembly",
+       "instance": "cargo"}
+    ]},
+    {"id": "barrel",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1, "z": 0.1, "sx": 0.94, "sy": 0.94, "sz": 0.94}}
+    ],
+     "children": [
+      {"id": "barrel-assembly",
+       "instance": "coopering"}
+    ]},
+    {"id": "lamp",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1, "y": 0.91, "z": 0.1, "sx": 0.8, "sy": 0.8, "sz": 0.8}}
+    ],
+     "children": [
+      {"id": "lamp-assembly",
+       "instance": "lamp"}
+    ]}
+  ]}
+}

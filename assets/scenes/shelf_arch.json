@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "root": {
+    "id": "shelf_arch",
+    "children": [
+      {
+        "id": "vault",
+        "components": [
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "sea_arch",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "slab0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.92,
+              "y": 0.2,
+              "sx": 0.68,
+              "sy": 0.86,
+              "sz": 0.89
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "rock",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "slab1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.8546,
+              "y": 0.7642,
+              "z": 0.1178,
+              "sx": 0.68,
+              "sy": 0.86,
+              "sz": 0.89,
+              "rz": 7.4485
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "rock",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "slab12",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.92,
+              "y": 0.2,
+              "z": -0.0751,
+              "sx": 0.68,
+              "sy": 0.86,
+              "sz": 0.89,
+              "rz": 89.3814
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "rock",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "reef",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.79,
+              "y": -0.24,
+              "z": 0.8,
+              "sx": 0.7,
+              "sy": 0.7,
+              "sz": 0.7
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "reef-assembly",
+            "instance": "islet"
+          }
+        ]
+      }
+    ]
+  }
+}

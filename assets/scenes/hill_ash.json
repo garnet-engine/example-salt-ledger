@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "root": {
+    "id": "hill_ash",
+    "children": [
+      {
+        "id": "trunk",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0,
+              "sx": 0.105,
+              "sy": 1.48,
+              "sz": 0.13,
+              "rz": -9
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "lee-limb",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.28,
+              "y": 0.88,
+              "z": 0.13,
+              "sx": 0.55,
+              "sy": 1.04,
+              "sz": 0.66,
+              "ry": -46
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "wind_crown",
+              "material": "crown"
+            }
+          }
+        ]
+      },
+      {
+        "id": "high-bough",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.18,
+              "y": 1.46,
+              "z": -0.18,
+              "sx": 0.67,
+              "sy": 0.99,
+              "sz": 0.61,
+              "ry": 26
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "wind_crown",
+              "material": "crownlight"
+            }
+          }
+        ]
+      },
+      {
+        "id": "shade-bough",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.58,
+              "y": 1.03,
+              "z": 0.13,
+              "sx": 0.51,
+              "sy": 0.87,
+              "sz": 0.49,
+              "ry": 143
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "wind_crown",
+              "material": "crown"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

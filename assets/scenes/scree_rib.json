@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "root": {
+    "id": "scree_rib",
+    "children": [
+      {
+        "id": "foot0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.0254,
+              "y": -0.11,
+              "z": 0.1421,
+              "ry": 56,
+              "sx": 0.3618,
+              "sy": 0.572,
+              "sz": 0.4358
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "slate0",
+              "material": "slate"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.6428,
+              "y": -0.11,
+              "z": 0.1974,
+              "ry": 16,
+              "sx": 0.5033,
+              "sy": 0.5326,
+              "sz": 0.3751
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "slate1",
+              "material": "slate"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.2543,
+              "y": -0.11,
+              "z": 0.1716,
+              "ry": -20,
+              "sx": 0.4697,
+              "sy": 0.4983,
+              "sz": 0.3422
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "slate2",
+              "material": "slate"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.1243,
+              "y": -0.11,
+              "z": -0.1179,
+              "ry": 12,
+              "sx": 0.3928,
+              "sy": 0.864,
+              "sz": 0.4861
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "slate0",
+              "material": "slate"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.5376,
+              "y": -0.11,
+              "z": -0.0415,
+              "ry": 35,
+              "sx": 0.3759,
+              "sy": 0.619,
+              "sz": 0.4615
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "slate1",
+              "material": "slate"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.9938,
+              "y": -0.11,
+              "z": -0.07,
+              "ry": 17,
+              "sx": 0.467,
+              "sy": 0.5791,
+              "sz": 0.4088
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "slate2",
+              "material": "slate"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 2.24,
+          "depth": 0.76
+        }
+      }
+    ]
+  }
+}

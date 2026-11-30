@@ -1,0 +1,507 @@
+{
+  "version": 1,
+  "root": {
+    "id": "tile_rack",
+    "children": [
+      {
+        "id": "strut0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.86,
+              "y": 0.5,
+              "sx": 0.095,
+              "sz": 0.13
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "strut1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.5,
+              "sx": 0.095,
+              "sz": 0.13
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "strut2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.86,
+              "y": 0.5,
+              "sx": 0.095,
+              "sz": 0.13
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "shelf0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.2,
+              "sx": 1.93,
+              "sy": 0.075,
+              "sz": 0.67
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "shelf1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.63,
+              "sx": 1.93,
+              "sy": 0.075,
+              "sz": 0.67
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.81,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "jade"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.695,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brick"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.58,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "cream"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.465,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "jade"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.35,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brick"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.235,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "cream"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.12,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "jade"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.005,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brick"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.11,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "cream"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile9",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.225,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "jade"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile10",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.34,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brick"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile11",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.455,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "cream"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile12",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.57,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "jade"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile13",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.685,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brick"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tile14",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.8,
+              "y": 0.83,
+              "rz": -11,
+              "sx": 0.077,
+              "sy": 0.42,
+              "sz": 0.51
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "cream"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 2.04,
+          "depth": 0.72
+        }
+      }
+    ]
+  }
+}

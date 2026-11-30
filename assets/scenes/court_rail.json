@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "root": {
+    "id": "court_rail",
+    "children": [
+      {
+        "id": "dado",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.18,
+              "sx": 2.16,
+              "sy": 0.34,
+              "sz": 0.55
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "cap",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.74,
+              "sx": 2.22,
+              "sy": 0.12,
+              "sz": 0.49
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "slate"
+            }
+          }
+        ]
+      },
+      {
+        "id": "picket0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.91,
+              "y": 0.34,
+              "sx": 0.1,
+              "sy": 0.36,
+              "sz": 0.13
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "picket1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.55,
+              "y": 0.34,
+              "sx": 0.1,
+              "sy": 0.36,
+              "sz": 0.13
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "picket2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.19,
+              "y": 0.34,
+              "sx": 0.1,
+              "sy": 0.36,
+              "sz": 0.13
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "picket3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.17,
+              "y": 0.34,
+              "sx": 0.1,
+              "sy": 0.36,
+              "sz": 0.13
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "picket4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.53,
+              "y": 0.34,
+              "sx": 0.1,
+              "sy": 0.36,
+              "sz": 0.13
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "picket5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.89,
+              "y": 0.34,
+              "sx": 0.1,
+              "sy": 0.36,
+              "sz": 0.13
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "limestone"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 2.21,
+          "depth": 0.54
+        }
+      }
+    ]
+  }
+}

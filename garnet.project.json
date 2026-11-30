@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "name": "The Salt Ledger",
+  "app_id": "org.garnetengine.saltledger",
+  "version": "0.1.0",
+  "executable": "SaltLedger",
+  "entry": "desktop.cr",
+  "dependencies": [
+    "garnet-engine",
+    "garnet-text-system",
+    "garnet-audio",
+    "garnet-content",
+    "garnet-graphics-stb",
+    "garnet-model",
+    "garnet-model-scene",
+    "garnet-scene-data",
+    "garnet-storage",
+    "garnet-text-harfbuzz",
+    "garnet-ui",
+    "garnet-vector"
+  ],
+  "assets": {
+    "roots": [
+      "assets"
+    ]
+  },
+  "resources": [
+    {
+      "from": "README.md"
+    },
+    {
+      "from": "DESIGN.md"
+    }
+  ],
+  "icon": "art/Ledger.icns",
+  "scenes": {
+    "paths": [],
+    "start": null
+  },
+  "specs": [
+    "*_spec.cr"
+  ],
+  "targets": {
+    "desktop-gl": {
+      "platform": "desktop",
+      "backend": "gl"
+    }
+  },
+  "default_target": "desktop-gl"
+}

@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "root": {"id": "bridge",
+   "children": [
+    {"id": "plank0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -2.6, "y": 0.35, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "plank1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -2.18, "y": 0.4122, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "plank2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -1.76, "y": 0.4708, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "plank3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -1.34, "y": 0.5224, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "plank4",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.92, "y": 0.564, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "plank5",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.5, "y": 0.5931, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "plank6",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.08, "y": 0.6081, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "plank7",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.34, "y": 0.6081, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "plank8",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.76, "y": 0.5931, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "plank9",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.18, "y": 0.564, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "plank10",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.6, "y": 0.5224, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "plank11",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 2.02, "y": 0.4708, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "plank12",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 2.44, "y": 0.4122, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "plank13",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 2.86, "y": 0.35, "sx": 0.39, "sy": 0.16, "sz": 1.31}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "driftwood"}}
+    ]},
+    {"id": "post0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -2.65, "y": 0.11, "z": 0.73, "sx": 0.73, "sy": 0.73, "sz": 0.73}}
+    ],
+     "children": [
+      {"id": "post0-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "post1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -1.55, "y": 0.11, "z": 0.73, "sx": 0.73, "sy": 0.73, "sz": 0.73}}
+    ],
+     "children": [
+      {"id": "post1-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "post2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.45, "y": 0.11, "z": 0.73, "sx": 0.73, "sy": 0.73, "sz": 0.73}}
+    ],
+     "children": [
+      {"id": "post2-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "post3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.65, "y": 0.11, "z": 0.73, "sx": 0.73, "sy": 0.73, "sz": 0.73}}
+    ],
+     "children": [
+      {"id": "post3-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "post4",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.75, "y": 0.11, "z": 0.73, "sx": 0.73, "sy": 0.73, "sz": 0.73}}
+    ],
+     "children": [
+      {"id": "post4-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "post5",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 2.85, "y": 0.11, "z": 0.73, "sx": 0.73, "sy": 0.73, "sz": 0.73}}
+    ],
+     "children": [
+      {"id": "post5-assembly",
+       "instance": "bollard"}
+    ]},
+    {"id": "handrail",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 1.0, "z": 0.73, "sx": 5.78, "sy": 0.055, "sz": 0.055}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "iron"}}
+    ]}
+  ]}
+}

@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "root": {
+    "id": "chimneypot",
+    "children": [
+      {
+        "id": "brickwork",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.58,
+              "sx": 0.44,
+              "sy": 1.16,
+              "sz": 0.49
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brick"
+            }
+          }
+        ]
+      },
+      {
+        "id": "coping",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 1.19,
+              "sx": 0.53,
+              "sy": 0.14,
+              "sz": 0.61
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "pipe0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.13,
+              "y": 1.23,
+              "sx": 0.12,
+              "sy": 0.36,
+              "sz": 0.14
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "jug",
+              "material": "brick"
+            }
+          }
+        ]
+      },
+      {
+        "id": "pipe1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.12,
+              "y": 1.23,
+              "sx": 0.12,
+              "sy": 0.36,
+              "sz": 0.14
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "jug",
+              "material": "brick"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

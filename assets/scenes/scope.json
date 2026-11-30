@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "root": {
+    "id": "scope",
+    "children": [
+      {
+        "id": "pedestal",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "sx": 0.32,
+              "sy": 1.16,
+              "sz": 0.32
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "jug",
+              "material": "slate"
+            }
+          }
+        ]
+      },
+      {
+        "id": "bearing",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 1.1,
+              "sx": 0.18,
+              "sy": 0.22,
+              "sz": 0.18
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tube",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 1.3,
+              "sx": 0.21,
+              "sy": 1.11,
+              "sz": 0.21,
+              "rz": -69.9009
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "jug",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "lamp",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.54,
+              "z": 0.3,
+              "sx": 0.7,
+              "sy": 0.7,
+              "sz": 0.7
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "lamp-assembly",
+            "instance": "lamp"
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 0.68,
+          "depth": 0.64
+        }
+      }
+    ]
+  }
+}

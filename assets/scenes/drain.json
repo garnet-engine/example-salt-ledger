@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "root": {"id": "drain",
+   "children": [
+    {"id": "stone",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.12, "sx": 1.6, "sy": 0.24, "sz": 0.79}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "limestone"}}
+    ]},
+    {"id": "bar0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.64, "y": 0.251, "sx": 0.07, "sy": 0.025, "sz": 0.59}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "iron"}}
+    ]},
+    {"id": "bar1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.48, "y": 0.251, "sx": 0.07, "sy": 0.025, "sz": 0.59}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "iron"}}
+    ]},
+    {"id": "bar2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.32, "y": 0.251, "sx": 0.07, "sy": 0.025, "sz": 0.59}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "iron"}}
+    ]},
+    {"id": "bar3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.16, "y": 0.251, "sx": 0.07, "sy": 0.025, "sz": 0.59}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "iron"}}
+    ]},
+    {"id": "bar4",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.251, "sx": 0.07, "sy": 0.025, "sz": 0.59}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "iron"}}
+    ]},
+    {"id": "bar5",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.16, "y": 0.251, "sx": 0.07, "sy": 0.025, "sz": 0.59}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "iron"}}
+    ]},
+    {"id": "bar6",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.32, "y": 0.251, "sx": 0.07, "sy": 0.025, "sz": 0.59}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "iron"}}
+    ]},
+    {"id": "bar7",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.48, "y": 0.251, "sx": 0.07, "sy": 0.025, "sz": 0.59}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "iron"}}
+    ]},
+    {"id": "bar8",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.64, "y": 0.251, "sx": 0.07, "sy": 0.025, "sz": 0.59}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "iron"}}
+    ]}
+  ]}
+}

@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "root": {"id": "gearwheel",
+   "components": [
+    {"type": "rotor", "version": 1, "values": {"speed": -0.67}}
+  ],
+   "children": [
+    {"id": "ring",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"sx": 1.11, "sy": 0.27, "sz": 1.11}},
+      {"type": "surface", "version": 1, "values": {"mesh": "band", "material": "brass"}}
+    ]},
+    {"id": "axle",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": -0.1, "sx": 0.36, "sy": 0.45, "sz": 0.36}},
+      {"type": "surface", "version": 1, "values": {"mesh": "disc", "material": "iron"}}
+    ]},
+    {"id": "spoke0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.13, "sx": 2.09, "sy": 0.11, "sz": 0.082}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "spoke1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.13, "sx": 2.09, "sy": 0.11, "sz": 0.082, "ry": 29.7938}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "spoke2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.13, "sx": 2.09, "sy": 0.11, "sz": 0.082, "ry": 59.5876}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "spoke3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.13, "sx": 2.09, "sy": 0.11, "sz": 0.082, "ry": 89.3814}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "spoke4",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.13, "sx": 2.09, "sy": 0.11, "sz": 0.082, "ry": 119.1752}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "spoke5",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.13, "sx": 2.09, "sy": 0.11, "sz": 0.082, "ry": 148.969}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.12, "y": 0.12, "sx": 0.23, "sy": 0.26, "sz": 0.23}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.0525, "y": 0.12, "z": 0.3831, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -20.002}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.858, "y": 0.12, "z": 0.7199, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -39.9982}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.56, "y": 0.12, "z": 0.9699, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -60.0001}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth4",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.1945, "y": 0.12, "z": 1.103, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -80.0021}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth5",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.1945, "y": 0.12, "z": 1.103, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -99.9983}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth6",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.56, "y": 0.12, "z": 0.9699, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -120.0003}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth7",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.858, "y": 0.12, "z": 0.7199, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -140.0022}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth8",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -1.0525, "y": 0.12, "z": 0.3831, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -159.9985}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth9",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -1.12, "y": 0.12, "z": 0.0, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -180.0004}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth10",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -1.0525, "y": 0.12, "z": -0.3831, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -200.0024}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth11",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.858, "y": 0.12, "z": -0.7199, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -219.9986}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth12",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.56, "y": 0.12, "z": -0.9699, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -240.0006}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth13",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.1945, "y": 0.12, "z": -1.103, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -260.0025}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth14",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.1945, "y": 0.12, "z": -1.103, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -279.9987}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth15",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.56, "y": 0.12, "z": -0.9699, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -300.0007}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth16",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.858, "y": 0.12, "z": -0.7199, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -320.0027}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]},
+    {"id": "tooth17",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.0525, "y": 0.12, "z": -0.3831, "sx": 0.23, "sy": 0.26, "sz": 0.23, "ry": -339.9989}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "brass"}}
+    ]}
+  ]}
+}

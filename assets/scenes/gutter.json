@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "root": {
+    "id": "gutter",
+    "children": [
+      {
+        "id": "pipe",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "sx": 0.044,
+              "sy": 2.48,
+              "sz": 0.044
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "copper"
+            }
+          }
+        ]
+      },
+      {
+        "id": "strap0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.26,
+              "sx": 0.057,
+              "sy": 0.055,
+              "sz": 0.057
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "strap1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.93,
+              "sx": 0.057,
+              "sy": 0.055,
+              "sz": 0.057
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "strap2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 1.6,
+              "sx": 0.057,
+              "sy": 0.055,
+              "sz": 0.057
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "strap3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 2.2700000000000005,
+              "sx": 0.057,
+              "sy": 0.055,
+              "sz": 0.057
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "iron"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

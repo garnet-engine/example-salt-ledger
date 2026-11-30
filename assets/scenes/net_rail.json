@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "root": {
+    "id": "net_rail",
+    "children": [
+      {
+        "id": "pile0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.95,
+              "sx": 0.83,
+              "sy": 0.83,
+              "sz": 0.83
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pile0-asset",
+            "instance": "bollard"
+          }
+        ]
+      },
+      {
+        "id": "pile1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.05,
+              "z": 0.065,
+              "sx": 0.83,
+              "sy": 0.83,
+              "sz": 0.83
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pile1-asset",
+            "instance": "bollard"
+          }
+        ]
+      },
+      {
+        "id": "pile2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.05,
+              "sx": 0.83,
+              "sy": 0.83,
+              "sz": 0.83
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pile2-asset",
+            "instance": "bollard"
+          }
+        ]
+      },
+      {
+        "id": "strake0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.31,
+              "rz": -2,
+              "sx": 2.02,
+              "sy": 0.071,
+              "sz": 0.1
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "strake1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.63,
+              "sx": 2.02,
+              "sy": 0.071,
+              "sz": 0.1
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 2.02,
+          "depth": 0.31
+        }
+      }
+    ]
+  }
+}

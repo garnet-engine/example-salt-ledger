@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "root": {
+    "id": "pot",
+    "children": [
+      {
+        "id": "body",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "sx": 0.35,
+              "sy": 0.63,
+              "sz": 0.35
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "urn",
+              "material": "jade"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rim",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.6,
+              "sx": 0.21,
+              "sy": 0.07,
+              "sz": 0.21
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "cream"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 0.54,
+          "depth": 0.54
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+#!/bin/bash
+# Builds The Salt Ledger with the Garnet CLI from garnet.project.json.
+#   ./build [OUTPUT]      release executable (default /tmp/salt-ledger)
+#   ./build spec          the game's specs
+#   ./build engine-spec   model and scene-data specs this game relies on
+#   ./build renderer-spec OpenGL primitive specs
+set -eu
+cd "$(dirname "$0")"
+root="$(cd .. && pwd)"
+garnet="$root/scripts/garnet"
+case "${1:-}" in
+  spec) exec "$garnet" test --release ;;
+  engine-spec) specs=("$root/model/spec" "$root/scene-data/spec" "$root/scene-data/examples/bindings/integration_spec.cr") ;;
+  renderer-spec) specs=("$root/renderer-gl/spec/primitives_spec.cr") ;;
+  *) exec "$garnet" build --release -o "${1:-/tmp/salt-ledger}" ;;
+esac
+scope=()
+for spec in "${specs[@]}"; do scope+=(--for "$spec"); done
+eval "$("$garnet" env --natives "${scope[@]}")"
+exec crystal spec --release --link-flags=-L/opt/homebrew/lib "${specs[@]}"

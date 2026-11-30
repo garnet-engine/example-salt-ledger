@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "root": {
+    "id": "oat_tussock",
+    "children": [
+      {
+        "id": "seed",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.21,
+              "z": -0.08,
+              "ry": 7
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "seed-face",
+            "components": [
+              {
+                "type": "garnet.transform3d",
+                "version": 1,
+                "values": {
+                  "x": -0.59,
+                  "y": 1.17,
+                  "sx": 1.18,
+                  "sy": 1.17
+                }
+              },
+              {
+                "type": "surface",
+                "version": 1,
+                "values": {
+                  "mesh": "spray",
+                  "material": "leaf6"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lean",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.2,
+              "z": -0.21,
+              "ry": -46
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "lean-face",
+            "components": [
+              {
+                "type": "garnet.transform3d",
+                "version": 1,
+                "values": {
+                  "x": -0.455,
+                  "y": 0.89,
+                  "sx": 0.91,
+                  "sy": 0.89
+                }
+              },
+              {
+                "type": "surface",
+                "version": 1,
+                "values": {
+                  "mesh": "spray",
+                  "material": "leaf6"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stem",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.15,
+              "z": 0.16,
+              "ry": 48
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "stem-face",
+            "components": [
+              {
+                "type": "garnet.transform3d",
+                "version": 1,
+                "values": {
+                  "x": -0.315,
+                  "y": 0.81,
+                  "sx": 0.63,
+                  "sy": 0.81
+                }
+              },
+              {
+                "type": "surface",
+                "version": 1,
+                "values": {
+                  "mesh": "spray",
+                  "material": "leaf2"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 0.55,
+          "depth": 0.46
+        }
+      }
+    ]
+  }
+}

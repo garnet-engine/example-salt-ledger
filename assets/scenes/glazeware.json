@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "root": {"id": "glazeware",
+   "components": [{"type": "footprint", "version": 1, "values": {"width": 1.65, "depth": 0.56}}],
+    "children": [
+    {"id": "rack",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {}}
+    ],
+     "children": [
+      {"id": "rack-assembly",
+       "instance": "rack"}
+    ]},
+    {"id": "vessel0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.59, "y": 0.23, "sx": 0.53, "sy": 0.53, "sz": 0.53}}
+    ],
+     "children": [
+      {"id": "vessel0-assembly",
+       "instance": "pot"}
+    ]},
+    {"id": "vessel1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.2, "y": 0.23, "sx": 0.66, "sy": 0.66, "sz": 0.66, "ry": 45.8366}}
+    ],
+     "children": [
+      {"id": "vessel1-assembly",
+       "instance": "pitcher"}
+    ]},
+    {"id": "vessel2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.19, "y": 0.23, "sx": 0.79, "sy": 0.79, "sz": 0.79, "ry": 91.6732}}
+    ],
+     "children": [
+      {"id": "vessel2-assembly",
+       "instance": "pitcher"}
+    ]},
+    {"id": "vessel3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.58, "y": 0.23, "sx": 0.53, "sy": 0.53, "sz": 0.53, "ry": 137.5099}}
+    ],
+     "children": [
+      {"id": "vessel3-assembly",
+       "instance": "pot"}
+    ]},
+    {"id": "vessel4",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.59, "y": 0.82, "sx": 0.66, "sy": 0.66, "sz": 0.66, "ry": 183.3465}}
+    ],
+     "children": [
+      {"id": "vessel4-assembly",
+       "instance": "pitcher"}
+    ]},
+    {"id": "vessel5",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.2, "y": 0.82, "sx": 0.79, "sy": 0.79, "sz": 0.79, "ry": 229.1831}}
+    ],
+     "children": [
+      {"id": "vessel5-assembly",
+       "instance": "pitcher"}
+    ]},
+    {"id": "vessel6",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.19, "y": 0.82, "sx": 0.53, "sy": 0.53, "sz": 0.53, "ry": 275.0197}}
+    ],
+     "children": [
+      {"id": "vessel6-assembly",
+       "instance": "pot"}
+    ]},
+    {"id": "vessel7",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.58, "y": 0.82, "sx": 0.66, "sy": 0.66, "sz": 0.66, "ry": 320.8564}}
+    ],
+     "children": [
+      {"id": "vessel7-assembly",
+       "instance": "pitcher"}
+    ]},
+    {"id": "vessel8",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.59, "y": 1.42, "sx": 0.79, "sy": 0.79, "sz": 0.79, "ry": 366.693}}
+    ],
+     "children": [
+      {"id": "vessel8-assembly",
+       "instance": "pitcher"}
+    ]},
+    {"id": "vessel9",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.2, "y": 1.42, "sx": 0.53, "sy": 0.53, "sz": 0.53, "ry": 412.5296}}
+    ],
+     "children": [
+      {"id": "vessel9-assembly",
+       "instance": "pot"}
+    ]},
+    {"id": "vessel10",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.19, "y": 1.42, "sx": 0.66, "sy": 0.66, "sz": 0.66, "ry": 458.3662}}
+    ],
+     "children": [
+      {"id": "vessel10-assembly",
+       "instance": "pitcher"}
+    ]}
+  ]}
+}

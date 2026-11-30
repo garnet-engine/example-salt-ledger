@@ -1,0 +1,708 @@
+{
+  "version": 1,
+  "root": {
+    "id": "site7",
+    "children": [
+      {
+        "id": "placed0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.87,
+              "z": -1.36
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed0-assembly",
+            "instance": "press"
+          }
+        ]
+      },
+      {
+        "id": "placed1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.86,
+              "z": -1.64,
+              "ry": 7.2307
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed1-assembly",
+            "instance": "pipe"
+          }
+        ]
+      },
+      {
+        "id": "placed2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.38,
+              "z": -2.4,
+              "ry": 7.8151
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed2-assembly",
+            "instance": "press"
+          }
+        ]
+      },
+      {
+        "id": "placed3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.34,
+              "z": -1.91,
+              "ry": 1.2147
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed3-assembly",
+            "instance": "pipe"
+          }
+        ]
+      },
+      {
+        "id": "placed4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.82,
+              "z": -1.9,
+              "ry": -6.5031
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed4-assembly",
+            "instance": "balance"
+          }
+        ]
+      },
+      {
+        "id": "placed5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.9,
+              "z": -0.72,
+              "ry": -8.2391
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed5-assembly",
+            "instance": "gauge"
+          }
+        ]
+      },
+      {
+        "id": "placed6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "z": 0.64,
+              "ry": -2.4007,
+              "x": 3.49
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed6-assembly",
+            "instance": "drain"
+          }
+        ]
+      },
+      {
+        "id": "feature8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.2,
+              "z": -2.65,
+              "sx": 0.92,
+              "sy": 0.92,
+              "sz": 0.92
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "feature8-assembly",
+            "instance": "drivehouse"
+          }
+        ]
+      },
+      {
+        "id": "pipe_barrier8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -8.765,
+              "z": 0.42,
+              "sx": 1.0441
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pipe_barrier8-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "pipe_barrier9",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.64,
+              "z": -1.105,
+              "ry": -90.0,
+              "sx": 1.2696
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pipe_barrier9-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "pipe_barrier10",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.77,
+              "z": 0.19,
+              "sx": 0.8529
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pipe_barrier10-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "pipe_barrier11",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.17,
+              "z": 3.86,
+              "ry": 90.0,
+              "sx": 0.9314
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pipe_barrier11-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "pipe_barrier12",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.465,
+              "z": 2.275,
+              "ry": 42.0097,
+              "sx": 0.9302
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pipe_barrier12-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "pipe_barrier13",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.555,
+              "z": 1.64,
+              "sx": 1.1814
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pipe_barrier13-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "pipe_barrier14",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.685,
+              "z": -1.775,
+              "ry": -90.3097,
+              "sx": 0.9069
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pipe_barrier14-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "pipe_barrier15",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.645,
+              "z": -0.85,
+              "sx": 0.9461
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pipe_barrier15-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "pipe_barrier16",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.26,
+              "z": -0.325,
+              "ry": -38.9275,
+              "sx": 0.8192
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pipe_barrier16-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "pipe_barrier17",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.33,
+              "z": 0.225,
+              "ry": -3.4064,
+              "sx": 0.4125
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pipe_barrier17-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "pipe_barrier18",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 7.93,
+              "z": 3.875,
+              "ry": 90.0,
+              "sx": 0.8873
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pipe_barrier18-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "pipe_barrier19",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 9.215,
+              "z": 2.97,
+              "sx": 1.2598
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pipe_barrier19-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "west-bank20",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": -2.64,
+              "ry": 90,
+              "sx": 1.1805,
+              "sy": 0.8031
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank20-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "west-bank21",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": -0.22,
+              "ry": 90,
+              "sx": 1.1805,
+              "sy": 1.0394
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank21-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "west-bank22",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": 4.3,
+              "ry": 90,
+              "sx": 0.8293,
+              "sy": 0.8143
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank22-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "east-bank23",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": -2.9525,
+              "ry": 90,
+              "sx": 0.8756,
+              "sy": 0.7307
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank23-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "east-bank24",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": -1.1575,
+              "ry": 90,
+              "sx": 0.8756,
+              "sy": 0.9998
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank24-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "east-bank25",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": 2.9375,
+              "ry": 90,
+              "sx": 0.7195,
+              "sy": 0.9739
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank25-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "east-bank26",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": 4.4125,
+              "ry": 90,
+              "sx": 0.7195,
+              "sy": 0.9472
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank26-asset",
+            "instance": "pipe_barrier"
+          }
+        ]
+      },
+      {
+        "id": "boiler-bank1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.0247,
+              "z": -1.6569,
+              "ry": 0.9901,
+              "sx": 0.7734,
+              "sy": 0.7734,
+              "sz": 0.7734
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "boiler-bank1-asset",
+            "instance": "brass_pocket"
+          }
+        ]
+      },
+      {
+        "id": "boiler-bank2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.9512,
+              "z": -1.8435,
+              "ry": 9.4296,
+              "sx": 0.6152,
+              "sy": 0.6152,
+              "sz": 0.6152
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "boiler-bank2-asset",
+            "instance": "brass_pocket"
+          }
+        ]
+      },
+      {
+        "id": "boiler-bank3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.1399,
+              "z": -0.7905,
+              "ry": -13.5669,
+              "sx": 0.7585,
+              "sy": 0.7585,
+              "sz": 0.7585
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "boiler-bank3-asset",
+            "instance": "brass_pocket"
+          }
+        ]
+      },
+      {
+        "id": "cold-pipes1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.4023,
+              "z": -1.3766,
+              "ry": 4.0534,
+              "sx": 0.7506,
+              "sy": 0.7506,
+              "sz": 0.7506
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "cold-pipes1-asset",
+            "instance": "brass_pocket"
+          }
+        ]
+      },
+      {
+        "id": "cold-pipes2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.1615,
+              "z": -2.2173,
+              "ry": 12.2617,
+              "sx": 0.9588,
+              "sy": 0.9588,
+              "sz": 0.9588
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "cold-pipes2-asset",
+            "instance": "brass_pocket"
+          }
+        ]
+      },
+      {
+        "id": "cold-pipes3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.3641,
+              "z": -2.468,
+              "ry": -12.6578,
+              "sx": 0.8211,
+              "sy": 0.8211,
+              "sz": 0.8211
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "cold-pipes3-asset",
+            "instance": "brass_pocket"
+          }
+        ]
+      }
+    ]
+  }
+}

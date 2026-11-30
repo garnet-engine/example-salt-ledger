@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "root": {
+    "id": "balance",
+    "children": [
+      {
+        "id": "plinth",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "sx": 0.54,
+              "sy": 0.19,
+              "sz": 0.54
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "shaft",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.18,
+              "sx": 0.2,
+              "sy": 1.58,
+              "sz": 0.2
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "jug",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "beam",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 1.66,
+              "sx": 1.87,
+              "sy": 0.1,
+              "sz": 0.1,
+              "rz": 4.5837
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "chain0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.79,
+              "y": 0.96,
+              "sx": 0.018,
+              "sy": 0.68,
+              "sz": 0.018
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "chain1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.79,
+              "y": 0.96,
+              "sx": 0.018,
+              "sy": 0.68,
+              "sz": 0.018
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "pan0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.79,
+              "y": 0.86,
+              "sx": 0.29,
+              "sy": 0.14,
+              "sz": 0.29
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "bowl",
+              "material": "copper"
+            }
+          }
+        ]
+      },
+      {
+        "id": "pan1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.79,
+              "y": 0.86,
+              "sx": 0.29,
+              "sy": 0.14,
+              "sz": 0.29
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "bowl",
+              "material": "copper"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 0.78,
+          "depth": 0.73
+        }
+      }
+    ]
+  }
+}

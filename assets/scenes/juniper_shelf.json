@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "root": {
+    "id": "juniper_shelf",
+    "children": [
+      {
+        "id": "outcrop",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.04,
+              "y": -0.16,
+              "z": 0.1,
+              "ry": 11,
+              "sx": 1.02,
+              "sy": 0.96,
+              "sz": 0.62
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "slate0",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spur",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.48,
+              "y": -0.05,
+              "z": -0.13,
+              "rz": -17,
+              "sx": 0.49,
+              "sy": 1.12,
+              "sz": 0.39
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "slate1",
+              "material": "slate"
+            }
+          }
+        ]
+      },
+      {
+        "id": "juniper",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.21,
+              "z": 0.06,
+              "ry": -12
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "juniper-face",
+            "components": [
+              {
+                "type": "garnet.transform3d",
+                "version": 1,
+                "values": {
+                  "x": -0.545,
+                  "y": 0.86,
+                  "sx": 1.09,
+                  "sy": 0.86
+                }
+              },
+              {
+                "type": "surface",
+                "version": 1,
+                "values": {
+                  "mesh": "spray",
+                  "material": "leaf7"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "needles",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.32,
+              "z": 0.13,
+              "ry": 49
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "needles-face",
+            "components": [
+              {
+                "type": "garnet.transform3d",
+                "version": 1,
+                "values": {
+                  "x": -0.365,
+                  "y": 0.59,
+                  "sx": 0.73,
+                  "sy": 0.59
+                }
+              },
+              {
+                "type": "surface",
+                "version": 1,
+                "values": {
+                  "mesh": "spray",
+                  "material": "leaf7"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 1.36,
+          "depth": 0.81
+        }
+      }
+    ]
+  }
+}

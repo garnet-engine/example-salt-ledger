@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "root": {
+    "id": "parcel_cart",
+    "children": [
+      {
+        "id": "bed",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.48,
+              "sx": 1.69,
+              "sy": 0.18,
+              "sz": 0.89
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "wheel0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.55,
+              "y": 0.37,
+              "z": -0.45,
+              "sx": 0.36,
+              "sy": 0.09,
+              "sz": 0.36,
+              "rx": 89.9544
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "wheel1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.55,
+              "y": 0.37,
+              "z": -0.45,
+              "sx": 0.36,
+              "sy": 0.09,
+              "sz": 0.36,
+              "rx": 89.9544
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "wheel2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.55,
+              "y": 0.37,
+              "z": 0.45,
+              "sx": 0.36,
+              "sy": 0.09,
+              "sz": 0.36,
+              "rx": 89.9544
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "wheel3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.55,
+              "y": 0.37,
+              "z": 0.45,
+              "sx": 0.36,
+              "sy": 0.09,
+              "sz": 0.36,
+              "rx": 89.9544
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "mailbag",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.16,
+              "y": 0.58,
+              "sx": 0.72,
+              "sy": 0.72,
+              "sz": 0.72
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "mailbag-assembly",
+            "instance": "cargo"
+          }
+        ]
+      },
+      {
+        "id": "light",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.56,
+              "y": 0.59,
+              "sx": 0.64,
+              "sy": 0.64,
+              "sz": 0.64
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "light-assembly",
+            "instance": "lamp"
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 1.72,
+          "depth": 1.03
+        }
+      }
+    ]
+  }
+}

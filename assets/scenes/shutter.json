@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "root": {
+    "id": "shutter",
+    "children": [
+      {
+        "id": "window",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "sx": 0.5,
+              "sy": 0.76,
+              "sz": 0.03
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "indigo"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rib0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": -0.31,
+              "z": 0.031,
+              "sx": 0.5,
+              "sy": 0.04,
+              "sz": 0.046
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "teal"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rib1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": -0.20500000000000002,
+              "z": 0.031,
+              "sx": 0.5,
+              "sy": 0.04,
+              "sz": 0.046
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "teal"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rib2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": -0.1,
+              "z": 0.031,
+              "sx": 0.5,
+              "sy": 0.04,
+              "sz": 0.046
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "teal"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rib3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.0050000000000000044,
+              "z": 0.031,
+              "sx": 0.5,
+              "sy": 0.04,
+              "sz": 0.046
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "teal"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rib4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.10999999999999999,
+              "z": 0.031,
+              "sx": 0.5,
+              "sy": 0.04,
+              "sz": 0.046
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "teal"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rib5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.21500000000000002,
+              "z": 0.031,
+              "sx": 0.5,
+              "sy": 0.04,
+              "sz": 0.046
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "teal"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rib6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.32,
+              "z": 0.031,
+              "sx": 0.5,
+              "sy": 0.04,
+              "sz": 0.046
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "teal"
+            }
+          }
+        ]
+      },
+      {
+        "id": "sill",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": -0.4,
+              "sx": 0.63,
+              "sy": 0.08,
+              "sz": 0.19
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "limestone"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

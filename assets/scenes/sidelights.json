@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "root": {
+    "id": "sidelights",
+    "children": [
+      {
+        "id": "shutter0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.57,
+              "y": 1.4
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "shutter0-part",
+            "instance": "shutter"
+          }
+        ]
+      },
+      {
+        "id": "shutter1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.57,
+              "y": 1.4
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "shutter1-part",
+            "instance": "shutter"
+          }
+        ]
+      },
+      {
+        "id": "box",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.57,
+              "y": 0.88,
+              "z": 0.07,
+              "sx": 0.75,
+              "sy": 0.75,
+              "sz": 0.75
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "box-part",
+            "instance": "windowbox"
+          }
+        ]
+      }
+    ]
+  }
+}

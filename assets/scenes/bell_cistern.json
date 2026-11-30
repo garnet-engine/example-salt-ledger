@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "root": {
+    "id": "bell_cistern",
+    "children": [
+      {
+        "id": "backarch",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.3,
+              "z": -4.35,
+              "sx": 1.32,
+              "sy": 1.32,
+              "sz": 1.32
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "backarch-asset",
+            "instance": "sluice_arch"
+          }
+        ]
+      },
+      {
+        "id": "bell",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.0,
+              "y": 1.2,
+              "z": -0.8,
+              "sx": 2.1,
+              "sy": 2.1,
+              "sz": 2.1
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "bell-asset",
+            "instance": "lamp"
+          }
+        ]
+      },
+      {
+        "id": "witness",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.7,
+              "z": -1.17
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "witness-asset",
+            "instance": "balance"
+          }
+        ]
+      },
+      {
+        "id": "lift",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.2,
+              "z": 2.96
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "lift-asset",
+            "instance": "ladder"
+          }
+        ]
+      },
+      {
+        "id": "reading",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.7,
+              "z": -1.84
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "reading-asset",
+            "instance": "gauge_station"
+          }
+        ]
+      },
+      {
+        "id": "pipebank",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.2,
+              "z": -4.58,
+              "sx": 0.97,
+              "sy": 0.97,
+              "sz": 0.97
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "pipebank-asset",
+            "instance": "drivehouse"
+          }
+        ]
+      },
+      {
+        "id": "beacon0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.0,
+              "y": 1.34,
+              "z": -3.5,
+              "sx": 0.82,
+              "sy": 0.82,
+              "sz": 0.82
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "beacon0-asset",
+            "instance": "lamp"
+          }
+        ]
+      },
+      {
+        "id": "beacon1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.32,
+              "y": 1.34,
+              "z": -3.5,
+              "sx": 0.82,
+              "sy": 0.82,
+              "sz": 0.82
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "beacon1-asset",
+            "instance": "lamp"
+          }
+        ]
+      },
+      {
+        "id": "beacon2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.36,
+              "y": 1.34,
+              "z": -3.5,
+              "sx": 0.82,
+              "sy": 0.82,
+              "sz": 0.82
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "beacon2-asset",
+            "instance": "lamp"
+          }
+        ]
+      },
+      {
+        "id": "beacon3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.04,
+              "y": 1.34,
+              "z": -3.5,
+              "sx": 0.82,
+              "sy": 0.82,
+              "sz": 0.82
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "beacon3-asset",
+            "instance": "lamp"
+          }
+        ]
+      }
+    ]
+  }
+}

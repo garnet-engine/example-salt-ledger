@@ -1,0 +1,775 @@
+{
+  "version": 1,
+  "root": {
+    "id": "site0",
+    "children": [
+      {
+        "id": "placed0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -7.02,
+              "z": 0.23
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed0-assembly",
+            "instance": "loading"
+          }
+        ]
+      },
+      {
+        "id": "placed1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.46,
+              "z": 0.68,
+              "ry": 7.2307
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed1-assembly",
+            "instance": "parcel_cart"
+          }
+        ]
+      },
+      {
+        "id": "placed2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.97,
+              "z": -2.25,
+              "ry": 7.8151
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed2-assembly",
+            "instance": "market"
+          }
+        ]
+      },
+      {
+        "id": "placed3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.8,
+              "z": 4.94,
+              "ry": 1.2147
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed3-assembly",
+            "instance": "mooring"
+          }
+        ]
+      },
+      {
+        "id": "placed4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.83,
+              "z": 4.89,
+              "ry": -6.5031
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed4-assembly",
+            "instance": "mooring"
+          }
+        ]
+      },
+      {
+        "id": "placed5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.98,
+              "z": -0.8,
+              "ry": -8.2391
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed5-assembly",
+            "instance": "post"
+          }
+        ]
+      },
+      {
+        "id": "placed6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.36,
+              "z": 0.19,
+              "ry": -2.4007
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed6-assembly",
+            "instance": "drain"
+          }
+        ]
+      },
+      {
+        "id": "placed7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 6.94,
+              "z": -1.93,
+              "ry": 5.6436
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed7-assembly",
+            "instance": "bench"
+          }
+        ]
+      },
+      {
+        "id": "feature0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.1,
+              "z": -8
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "feature0-assembly",
+            "instance": "beacon"
+          }
+        ]
+      },
+      {
+        "id": "feature1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 6.4,
+              "z": -6.5,
+              "sx": 0.96,
+              "sy": 0.96,
+              "sz": 0.96
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "feature1-assembly",
+            "instance": "loading"
+          }
+        ]
+      },
+      {
+        "id": "net_rail10",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -9.3,
+              "z": 1.555,
+              "ry": 2.3426,
+              "sx": 1.0793
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "net_rail10-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "net_rail11",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -7.175,
+              "z": 1.565,
+              "ry": -3.0715,
+              "sx": 1.0063
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "net_rail11-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "net_rail12",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -5.46,
+              "z": 1.41,
+              "ry": 16.9275,
+              "sx": 0.7071
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "net_rail12-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "net_rail13",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.615,
+              "z": 0.51,
+              "ry": 77.3394,
+              "sx": 0.6933
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "net_rail13-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "net_rail14",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.01,
+              "z": 3.63,
+              "ry": 90.4696,
+              "sx": 1.1961
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "net_rail14-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "net_rail15",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.39,
+              "z": 2.065,
+              "ry": 28.706,
+              "sx": 0.7042
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "net_rail15-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "net_rail16",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.185,
+              "z": 1.65,
+              "ry": 4.2364,
+              "sx": 0.929
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "net_rail16-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "net_rail17",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.76,
+              "z": -2.135,
+              "ry": -38.7774,
+              "sx": 1.1192
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "net_rail17-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "net_rail18",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 6.735,
+              "z": -1.405,
+              "ry": -0.7921,
+              "sx": 1.0638
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "net_rail18-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "house0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.8,
+              "z": -4.3,
+              "ry": -20
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 3.9899999999999998,
+              "depth": 2.6
+            }
+          },
+          {
+            "type": "frontage",
+            "version": 1,
+            "values": {
+              "width": 3.9,
+              "height": 3.15,
+              "face": 4
+            }
+          }
+        ]
+      },
+      {
+        "id": "house1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.1,
+              "z": -4.22,
+              "ry": 14
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 3.19,
+              "depth": 2.6
+            }
+          },
+          {
+            "type": "frontage",
+            "version": 1,
+            "values": {
+              "width": 3.1,
+              "height": 2.53,
+              "face": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "house2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.55,
+              "z": -3.88,
+              "ry": -2
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 4.09,
+              "depth": 2.6
+            }
+          },
+          {
+            "type": "frontage",
+            "version": 1,
+            "values": {
+              "width": 4.0,
+              "height": 3.62,
+              "face": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": "house3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 7.3,
+              "z": -5.78,
+              "ry": -21
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 3.44,
+              "depth": 2.6
+            }
+          },
+          {
+            "type": "frontage",
+            "version": 1,
+            "values": {
+              "width": 3.35,
+              "height": 2.82,
+              "face": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "house4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 11.3,
+              "z": -3.88,
+              "ry": -11
+            }
+          },
+          {
+            "type": "footprint",
+            "version": 1,
+            "values": {
+              "width": 3.29,
+              "depth": 2.6
+            }
+          },
+          {
+            "type": "frontage",
+            "version": 1,
+            "values": {
+              "width": 3.2,
+              "height": 2.5,
+              "face": 5
+            }
+          }
+        ]
+      },
+      {
+        "id": "west-bank24",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": -2.8883,
+              "ry": 90,
+              "sx": 0.9382,
+              "sy": 0.6757
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank24-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "west-bank25",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": -0.965,
+              "ry": 90,
+              "sx": 0.9382,
+              "sy": 0.907
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank25-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "west-bank26",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": 0.9583,
+              "ry": 90,
+              "sx": 0.9382,
+              "sy": 1.079
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank26-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "west-bank27",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.33,
+              "z": 4.765,
+              "ry": 90,
+              "sx": 0.3756,
+              "sy": 0.7019
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank27-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "east-bank28",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": -2.8825,
+              "ry": 90,
+              "sx": 0.9439,
+              "sy": 1.015
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank28-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "east-bank29",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": -0.9475,
+              "ry": 90,
+              "sx": 0.9439,
+              "sy": 0.7058
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank29-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "east-bank30",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.33,
+              "z": 3.815,
+              "ry": 90,
+              "sx": 1.3024,
+              "sy": 0.823
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank30-asset",
+            "instance": "net_rail"
+          }
+        ]
+      },
+      {
+        "id": "sorting-yard1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -8.37,
+              "z": -0.0909,
+              "ry": -8.1376,
+              "sx": 1.0329,
+              "sy": 1.0329,
+              "sz": 1.0329
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "sorting-yard1-asset",
+            "instance": "loading_pocket"
+          }
+        ]
+      },
+      {
+        "id": "sorting-yard2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.0763,
+              "z": 0.3497,
+              "ry": -2.6786,
+              "sx": 0.7937,
+              "sy": 0.7937,
+              "sz": 0.7937
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "sorting-yard2-asset",
+            "instance": "loading_pocket"
+          }
+        ]
+      },
+      {
+        "id": "dockhead1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.1764,
+              "z": 3.2524,
+              "ry": 8.7783,
+              "sx": 0.6553,
+              "sy": 0.6553,
+              "sz": 0.6553
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "dockhead1-asset",
+            "instance": "loading_pocket"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "root": {
+    "id": "loftfront",
+    "children": [
+      {
+        "id": "balustrade",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 1.68,
+              "z": 0.18
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "balustrade-part",
+            "instance": "balcony"
+          }
+        ]
+      },
+      {
+        "id": "spout",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.38,
+              "y": 0.02,
+              "z": 0.035
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "spout-part",
+            "instance": "gutter"
+          }
+        ]
+      },
+      {
+        "id": "box",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.97,
+              "y": 0.91,
+              "z": 0.11
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "box-part",
+            "instance": "windowbox"
+          }
+        ]
+      }
+    ]
+  }
+}

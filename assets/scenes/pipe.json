@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "root": {"id": "pipe",
+   "components": [{"type": "footprint", "version": 1, "values": {"width": 1.28, "depth": 0.51}}],
+    "children": [
+    {"id": "body",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"sx": 0.12, "sy": 1.82, "sz": 0.12}},
+      {"type": "surface", "version": 1, "values": {"mesh": "disc", "material": "copper"}}
+    ]},
+    {"id": "flange0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.09, "sx": 0.18, "sy": 0.08, "sz": 0.18}},
+      {"type": "surface", "version": 1, "values": {"mesh": "band", "material": "iron"}}
+    ]},
+    {"id": "flange1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.91, "sx": 0.18, "sy": 0.08, "sz": 0.18}},
+      {"type": "surface", "version": 1, "values": {"mesh": "band", "material": "iron"}}
+    ]},
+    {"id": "flange2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 1.71, "sx": 0.18, "sy": 0.08, "sz": 0.18}},
+      {"type": "surface", "version": 1, "values": {"mesh": "band", "material": "iron"}}
+    ]}
+  ]}
+}

@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "root": {
+    "id": "salt_scrub",
+    "children": [
+      {
+        "id": "reef",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.05,
+              "y": -0.09,
+              "z": 0.11,
+              "sx": 0.62,
+              "sy": 0.57,
+              "sz": 0.42
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tide0",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "reef-crown",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.32,
+              "y": 0.02,
+              "z": -0.29,
+              "ry": 38,
+              "sx": 0.39,
+              "sy": 0.38,
+              "sz": 0.34
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tide1",
+              "material": "limestone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "lavender",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.31,
+              "z": 0.16,
+              "ry": 21
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "lavender-face",
+            "components": [
+              {
+                "type": "garnet.transform3d",
+                "version": 1,
+                "values": {
+                  "x": -0.48,
+                  "y": 0.76,
+                  "sx": 0.96,
+                  "sy": 0.76
+                }
+              },
+              {
+                "type": "surface",
+                "version": 1,
+                "values": {
+                  "mesh": "spray",
+                  "material": "leaf5"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentgrass",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.28,
+              "z": -0.05,
+              "ry": -39
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "bentgrass-face",
+            "components": [
+              {
+                "type": "garnet.transform3d",
+                "version": 1,
+                "values": {
+                  "x": -0.405,
+                  "y": 0.59,
+                  "sx": 0.81,
+                  "sy": 0.59
+                }
+              },
+              {
+                "type": "surface",
+                "version": 1,
+                "values": {
+                  "mesh": "spray",
+                  "material": "leaf5"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 0.88,
+          "depth": 0.6
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "root": {
+    "id": "resin_altar",
+    "components": [{"type": "footprint", "version": 1, "values": {"width": 0.81, "depth": 0.69}}],
+    "children": [
+      {
+        "id": "stump",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "sx": 0.48,
+              "sy": 1.57,
+              "sz": 0.42
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "snag",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.12,
+              "y": 0.91,
+              "z": 0.03,
+              "rz": -44,
+              "sx": 0.1,
+              "sy": 1.28,
+              "sz": 0.14
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ribbon0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.27,
+              "y": 1.48,
+              "z": 0.14,
+              "sx": 0.19,
+              "sy": 0.31,
+              "sz": 0.045
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "indigo"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ribbon1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.44,
+              "y": 1.525,
+              "z": 0.14,
+              "rz": 4,
+              "sx": 0.19,
+              "sy": 0.373,
+              "sz": 0.045
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "indigo"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ribbon2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.61,
+              "y": 1.57,
+              "z": 0.14,
+              "rz": 8,
+              "sx": 0.19,
+              "sy": 0.31,
+              "sz": 0.045
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "indigo"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ribbon3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.78,
+              "y": 1.615,
+              "z": 0.14,
+              "rz": 12,
+              "sx": 0.19,
+              "sy": 0.373,
+              "sz": 0.045
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "indigo"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ribbon4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.95,
+              "y": 1.66,
+              "z": 0.14,
+              "rz": 16,
+              "sx": 0.19,
+              "sy": 0.31,
+              "sz": 0.045
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "indigo"
+            }
+          }
+        ]
+      },
+      {
+        "id": "basin",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.5,
+              "z": 0.24,
+              "sx": 0.7,
+              "sy": 0.7,
+              "sz": 0.7
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "basin-asset",
+            "instance": "pot"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "root": {"id": "lamp",
+   "children": [
+    {"id": "socket",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"sx": 0.13, "sy": 0.25, "sz": 0.13}},
+      {"type": "surface", "version": 1, "values": {"mesh": "urn", "material": "brass"}}
+    ]},
+    {"id": "glass",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.19, "sx": 0.19, "sy": 0.34, "sz": 0.19}},
+      {"type": "surface", "version": 1, "values": {"mesh": "barrel", "material": "amber"}}
+    ]},
+    {"id": "hood",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.51, "sx": 0.24, "sy": 0.16, "sz": 0.24}},
+      {"type": "surface", "version": 1, "values": {"mesh": "hat", "material": "copper"}}
+    ]},
+    {"id": "hoop",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.5, "sx": 0.19, "sy": 0.04, "sz": 0.19}},
+      {"type": "surface", "version": 1, "values": {"mesh": "band", "material": "brass"}}
+    ]}
+  ]}
+}

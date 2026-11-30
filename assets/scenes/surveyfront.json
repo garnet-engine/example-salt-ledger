@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "root": {
+    "id": "surveyfront",
+    "children": [
+      {
+        "id": "rail",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 2.03,
+              "z": 0.15
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "rail-part",
+            "instance": "balcony"
+          }
+        ]
+      },
+      {
+        "id": "scope",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.58,
+              "z": 0.38,
+              "sx": 0.65,
+              "sy": 0.65,
+              "sz": 0.65
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scope-part",
+            "instance": "scope"
+          }
+        ]
+      },
+      {
+        "id": "lamp",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.84,
+              "y": 1.77,
+              "z": 0.11
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "lamp-part",
+            "instance": "lamp"
+          }
+        ]
+      },
+      {
+        "id": "spout",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.55,
+              "z": 0.08
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "spout-part",
+            "instance": "gutter"
+          }
+        ]
+      }
+    ]
+  }
+}

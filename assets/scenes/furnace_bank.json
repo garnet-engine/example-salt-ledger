@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "root": {"id": "furnace_bank",
+   "children": [
+    {"id": "oven0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -1.7, "sx": 1.17, "sy": 1.17, "sz": 1.17}}
+    ],
+     "children": [
+      {"id": "oven0-assembly",
+       "instance": "kiln"}
+    ]},
+    {"id": "oven1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.04, "sx": 0.96, "sy": 0.96, "sz": 0.96}}
+    ],
+     "children": [
+      {"id": "oven1-assembly",
+       "instance": "kiln"}
+    ]},
+    {"id": "oven2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.78, "sx": 1.17, "sy": 1.17, "sz": 1.17}}
+    ],
+     "children": [
+      {"id": "oven2-assembly",
+       "instance": "kiln"}
+    ]},
+    {"id": "smokestack0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -1.5, "y": 1.4, "z": -0.6, "sx": 0.45, "sy": 2.84, "sz": 0.45}},
+      {"type": "surface", "version": 1, "values": {"mesh": "tower", "material": "brick"}}
+    ]},
+    {"id": "smokestack1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.09, "y": 1.4, "z": -0.6, "sx": 0.45, "sy": 3.64, "sz": 0.45}},
+      {"type": "surface", "version": 1, "values": {"mesh": "tower", "material": "brick"}}
+    ]},
+    {"id": "smokestack2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.68, "y": 1.4, "z": -0.6, "sx": 0.45, "sy": 4.44, "sz": 0.45}},
+      {"type": "surface", "version": 1, "values": {"mesh": "tower", "material": "brick"}}
+    ]},
+    {"id": "crown0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -1.5, "y": 4.13, "z": -0.6, "sx": 0.36, "sy": 0.17, "sz": 0.36}},
+      {"type": "surface", "version": 1, "values": {"mesh": "band", "material": "cream"}}
+    ]},
+    {"id": "crown1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.09, "y": 4.93, "z": -0.6, "sx": 0.36, "sy": 0.17, "sz": 0.36}},
+      {"type": "surface", "version": 1, "values": {"mesh": "band", "material": "cream"}}
+    ]},
+    {"id": "crown2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.68, "y": 5.73, "z": -0.6, "sx": 0.36, "sy": 0.17, "sz": 0.36}},
+      {"type": "surface", "version": 1, "values": {"mesh": "band", "material": "cream"}}
+    ]},
+    {"id": "drain0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -1.6, "y": 0.2, "z": 0.83, "sx": 0.59, "sy": 0.59, "sz": 0.59, "rz": 89.9544}}
+    ],
+     "children": [
+      {"id": "drain0-assembly",
+       "instance": "pipe"}
+    ]},
+    {"id": "drain1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.6, "y": 0.2, "z": 0.83, "sx": 0.59, "sy": 0.59, "sz": 0.59, "rz": 89.9544}}
+    ],
+     "children": [
+      {"id": "drain1-assembly",
+       "instance": "pipe"}
+    ]},
+    {"id": "drain2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.4, "y": 0.2, "z": 0.83, "sx": 0.59, "sy": 0.59, "sz": 0.59, "rz": 89.9544}}
+    ],
+     "children": [
+      {"id": "drain2-assembly",
+       "instance": "pipe"}
+    ]},
+    {"id": "drain3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.4, "y": 0.2, "z": 0.83, "sx": 0.59, "sy": 0.59, "sz": 0.59, "rz": 89.9544}}
+    ],
+     "children": [
+      {"id": "drain3-assembly",
+       "instance": "pipe"}
+    ]}
+  ]}
+}

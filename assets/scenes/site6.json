@@ -1,0 +1,1247 @@
+{
+  "version": 1,
+  "root": {
+    "id": "site6",
+    "children": [
+      {
+        "id": "placed0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -7.92,
+              "z": 0.43
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed0-assembly",
+            "instance": "islet"
+          }
+        ]
+      },
+      {
+        "id": "placed1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.28,
+              "z": 1.37,
+              "ry": 7.2307
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed1-assembly",
+            "instance": "gauge_station"
+          }
+        ]
+      },
+      {
+        "id": "placed2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.2,
+              "z": -2.35,
+              "ry": 7.8151
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed2-assembly",
+            "instance": "sail"
+          }
+        ]
+      },
+      {
+        "id": "placed3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -7.71,
+              "z": -2.2,
+              "ry": 1.2147
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed3-assembly",
+            "instance": "scope"
+          }
+        ]
+      },
+      {
+        "id": "placed4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.8,
+              "z": -2.6,
+              "ry": -6.5031
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "placed4-assembly",
+            "instance": "cargo"
+          }
+        ]
+      },
+      {
+        "id": "feature7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.5,
+              "z": -6.5,
+              "sx": 1.32,
+              "sy": 1.32,
+              "sz": 1.32
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "feature7-assembly",
+            "instance": "viaduct"
+          }
+        ]
+      },
+      {
+        "id": "underweiraccess",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 6.32,
+              "z": 3.78
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "underweiraccess-asset",
+            "instance": "weir_hatch"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -9.72,
+              "z": 1.779,
+              "ry": 5.8395,
+              "sx": 0.8672,
+              "sy": 1.062
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib7-asset",
+            "instance": "scree_rib"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -7.98,
+              "z": 1.645,
+              "ry": 0.6662,
+              "sx": 0.8432,
+              "sy": 1.226
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib8-asset",
+            "instance": "scree_rib1"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib9",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.74,
+              "z": 1.182,
+              "ry": 35.3948,
+              "sx": 0.457,
+              "sy": 1.063
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib9-asset",
+            "instance": "scree_rib2"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib10",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.045,
+              "z": -2.833,
+              "ry": -65.4042,
+              "sx": 0.7655,
+              "sy": 1.203
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib10-asset",
+            "instance": "scree_rib1"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib11",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.39,
+              "z": -1.469,
+              "ry": -54.9262,
+              "sx": 0.563,
+              "sy": 0.75
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib11-asset",
+            "instance": "scree_rib2"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib12",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.89,
+              "z": -0.368,
+              "ry": -70.4976,
+              "sx": 0.4992,
+              "sy": 0.778
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib12-asset",
+            "instance": "scree_rib1"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib13",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.51,
+              "z": 0.717,
+              "ry": -67.6199,
+              "sx": 0.5407,
+              "sy": 0.804
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib13-asset",
+            "instance": "scree_rib2"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib14",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.405,
+              "z": 4.159,
+              "ry": 50.5993,
+              "sx": 0.8881,
+              "sy": 0.78
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib14-asset",
+            "instance": "scree_rib"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib15",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.03,
+              "z": 2.83,
+              "ry": 85.4622,
+              "sx": 0.6196,
+              "sy": 1.382
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib15-asset",
+            "instance": "scree_rib1"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib16",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.945,
+              "z": 1.77,
+              "ry": 107.4299,
+              "sx": 0.4419,
+              "sy": 0.773
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib16-asset",
+            "instance": "scree_rib2"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib17",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.305,
+              "z": 0.865,
+              "ry": 43.8188,
+              "sx": 0.6726,
+              "sy": 1.312
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib17-asset",
+            "instance": "scree_rib"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib18",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.645,
+              "z": 0.315,
+              "ry": 5.0721,
+              "sx": 0.8317,
+              "sy": 1.131
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib18-asset",
+            "instance": "scree_rib"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib19",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.32,
+              "z": 0.42,
+              "ry": -12.2361,
+              "sx": 0.8326,
+              "sy": 1.234
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib19-asset",
+            "instance": "scree_rib2"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib20",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.75,
+              "z": 0.955,
+              "ry": -30.6114,
+              "sx": 0.6835,
+              "sy": 1.205
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib20-asset",
+            "instance": "scree_rib2"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib21",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 6.685,
+              "z": -2.97,
+              "ry": -32.7604,
+              "sx": 0.6704,
+              "sy": 0.93
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib21-asset",
+            "instance": "scree_rib1"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib22",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 7.77,
+              "z": -2.19,
+              "ry": -38.7966,
+              "sx": 0.6415,
+              "sy": 1.274
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib22-asset",
+            "instance": "scree_rib2"
+          }
+        ]
+      },
+      {
+        "id": "scree_rib23",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 9.425,
+              "z": -1.715,
+              "ry": -3.2491,
+              "sx": 1.1244,
+              "sy": 0.895
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "scree_rib23-asset",
+            "instance": "scree_rib"
+          }
+        ]
+      },
+      {
+        "id": "objective",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.7,
+              "z": -2.29
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "objective-asset",
+            "instance": "stone_cairn"
+          }
+        ]
+      },
+      {
+        "id": "west-bank25",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.5673,
+              "z": -2.858,
+              "ry": 102.2154,
+              "sx": 0.9675,
+              "sy": 0.964
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank25-asset",
+            "instance": "scree_rib2"
+          }
+        ]
+      },
+      {
+        "id": "west-bank26",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.5783,
+              "z": -0.875,
+              "ry": 101.6211,
+              "sx": 0.9675,
+              "sy": 0.6526
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank26-asset",
+            "instance": "scree_rib"
+          }
+        ]
+      },
+      {
+        "id": "west-bank27",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.5888,
+              "z": 1.108,
+              "ry": 79.205,
+              "sx": 0.9675,
+              "sy": 0.7617
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank27-asset",
+            "instance": "scree_rib2"
+          }
+        ]
+      },
+      {
+        "id": "west-bank28",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -10.3011,
+              "z": 4.855,
+              "ry": 95.7753,
+              "sx": 0.2878,
+              "sy": 0.9078
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "west-bank28-asset",
+            "instance": "scree_rib2"
+          }
+        ]
+      },
+      {
+        "id": "east-bank29",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.5057,
+              "z": -2.68,
+              "ry": 86.3601,
+              "sx": 1.1415,
+              "sy": 0.9672
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank29-asset",
+            "instance": "scree_rib"
+          }
+        ]
+      },
+      {
+        "id": "east-bank30",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.3919,
+              "z": 2.0,
+              "ry": 81.6496,
+              "sx": 1.0244,
+              "sy": 0.8123
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank30-asset",
+            "instance": "scree_rib"
+          }
+        ]
+      },
+      {
+        "id": "east-bank31",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 10.3696,
+              "z": 4.1,
+              "ry": 92.6192,
+              "sx": 1.0244,
+              "sy": 0.902
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "east-bank31-asset",
+            "instance": "scree_rib"
+          }
+        ]
+      },
+      {
+        "id": "western-spur1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -6.9864,
+              "z": -0.114,
+              "ry": 4.699,
+              "sx": 1.178,
+              "sy": 1.178,
+              "sz": 1.178
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "western-spur1-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "western-spur2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -9.5479,
+              "z": 0.032,
+              "ry": 143.203,
+              "sx": 0.934,
+              "sy": 0.934,
+              "sz": 0.934
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "western-spur2-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "western-spur3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -8.0565,
+              "z": 0.606,
+              "ry": -130.124,
+              "sx": 0.908,
+              "sy": 0.908,
+              "sz": 0.908
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "western-spur3-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "western-spur4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -9.0563,
+              "z": -1.191,
+              "ry": 97.669,
+              "sx": 0.922,
+              "sy": 0.922,
+              "sz": 0.922
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "western-spur4-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "western-spur5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -8.1494,
+              "z": -0.571,
+              "ry": -44.332,
+              "sx": 0.611,
+              "sy": 0.611,
+              "sz": 0.611
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "western-spur5-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "broken-face1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.8078,
+              "z": -0.898,
+              "ry": 69.341,
+              "sx": 1.161,
+              "sy": 1.161,
+              "sz": 1.161
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "broken-face1-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "broken-face2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.9127,
+              "z": -1.75,
+              "ry": 18.347,
+              "sx": 0.516,
+              "sy": 0.516,
+              "sz": 0.516
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "broken-face2-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "broken-face3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -3.2311,
+              "z": -2.178,
+              "ry": 63.951,
+              "sx": 0.818,
+              "sy": 0.818,
+              "sz": 0.818
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "broken-face3-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "broken-face4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -2.062,
+              "z": -2.151,
+              "ry": -4.693,
+              "sx": 0.749,
+              "sy": 0.749,
+              "sz": 0.749
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "broken-face4-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "broken-face5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -4.3308,
+              "z": -2.501,
+              "ry": -135.608,
+              "sx": 0.478,
+              "sy": 0.478,
+              "sz": 0.478
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "broken-face5-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "high-shelf1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.0661,
+              "z": 2.734,
+              "ry": 9.493,
+              "sx": 0.807,
+              "sy": 0.807,
+              "sz": 0.807
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shelf1-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "high-shelf2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.6198,
+              "z": 2.607,
+              "ry": -13.225,
+              "sx": 0.638,
+              "sy": 0.638,
+              "sz": 0.638
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shelf2-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "high-shelf3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.1861,
+              "z": 1.464,
+              "ry": 40.06,
+              "sx": 1.07,
+              "sy": 1.07,
+              "sz": 1.07
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shelf3-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "high-shelf4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 5.3076,
+              "z": 2.017,
+              "ry": -61.823,
+              "sx": 0.816,
+              "sy": 0.816,
+              "sz": 0.816
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shelf4-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "high-shelf5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 3.1421,
+              "z": 1.591,
+              "ry": -66.15,
+              "sx": 0.848,
+              "sy": 0.848,
+              "sz": 0.848
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shelf5-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "high-shelf6",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.4647,
+              "z": 2.309,
+              "ry": 51.963,
+              "sx": 0.713,
+              "sy": 0.713,
+              "sz": 0.713
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shelf6-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "high-shelf7",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.867,
+              "z": 1.291,
+              "ry": -19.189,
+              "sx": 0.986,
+              "sy": 0.986,
+              "sz": 0.986
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shelf7-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "high-shelf8",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 4.9673,
+              "z": 1.18,
+              "ry": -75.548,
+              "sx": 0.565,
+              "sy": 0.565,
+              "sz": 0.565
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shelf8-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "high-shelf9",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 2.9398,
+              "z": 0.793,
+              "ry": 31.869,
+              "sx": 0.569,
+              "sy": 0.569,
+              "sz": 0.569
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "high-shelf9-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "eastern-rim1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 8.7015,
+              "z": -2.382,
+              "ry": 120.739,
+              "sx": 1.097,
+              "sy": 1.097,
+              "sz": 1.097
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "eastern-rim1-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "eastern-rim2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 7.3305,
+              "z": -2.116,
+              "ry": 134.83,
+              "sx": 0.698,
+              "sy": 0.698,
+              "sz": 0.698
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "eastern-rim2-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "eastern-rim3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 7.3663,
+              "z": -2.981,
+              "ry": 85.707,
+              "sx": 0.823,
+              "sy": 0.823,
+              "sz": 0.823
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "eastern-rim3-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "eastern-rim4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 8.7141,
+              "z": -3.332,
+              "ry": 96.681,
+              "sx": 0.67,
+              "sy": 0.67,
+              "sz": 0.67
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "eastern-rim4-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      },
+      {
+        "id": "eastern-rim5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 9.6029,
+              "z": -2.09,
+              "ry": -4.363,
+              "sx": 0.531,
+              "sy": 0.531,
+              "sz": 0.531
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "eastern-rim5-asset",
+            "instance": "juniper_shelf"
+          }
+        ]
+      }
+    ]
+  }
+}

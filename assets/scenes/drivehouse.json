@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "root": {"id": "drivehouse",
+   "children": [
+    {"id": "press-left",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -2.15, "sx": 1.13, "sy": 1.13, "sz": 1.13}}
+    ],
+     "children": [
+      {"id": "press-left-assembly",
+       "instance": "press"}
+    ]},
+    {"id": "press-right",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 2.15, "sx": 1.13, "sy": 1.13, "sz": 1.13}}
+    ],
+     "children": [
+      {"id": "press-right-assembly",
+       "instance": "press"}
+    ]},
+    {"id": "shaft",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 2.45, "sx": 5.33, "sy": 0.16, "sz": 0.16}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "iron"}}
+    ]},
+    {"id": "drive0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -1.24, "y": 2.4, "z": 0.11, "sx": 0.69, "sy": 0.69, "sz": 0.69, "rx": 90.0002}}
+    ],
+     "children": [
+      {"id": "gear0",
+       "instance": "gearwheel"}
+    ]},
+    {"id": "drive1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.11, "y": 2.4, "z": 0.11, "sx": 0.42, "sy": 0.42, "sz": 0.42, "rx": 90.0002}}
+    ],
+     "children": [
+      {"id": "gear1",
+       "instance": "gearwheel"}
+    ]},
+    {"id": "drive2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.02, "y": 2.4, "z": 0.11, "sx": 0.63, "sy": 0.63, "sz": 0.63, "rx": 90.0002}}
+    ],
+     "children": [
+      {"id": "gear2",
+       "instance": "gearwheel"}
+    ]},
+    {"id": "gauge",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 2.64, "z": 0.3, "sx": 0.93, "sy": 0.93, "sz": 0.93}}
+    ],
+     "children": [
+      {"id": "gauge-assembly",
+       "instance": "gauge"}
+    ]}
+  ]}
+}

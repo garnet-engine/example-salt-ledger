@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "root": {
+    "id": "wrack_ledge1",
+    "children": [
+      {
+        "id": "foot0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.0096,
+              "y": -0.11,
+              "z": -0.025,
+              "ry": 26.142,
+              "sx": 0.373,
+              "sy": 0.821,
+              "sz": 0.4445
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tide0",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.5892,
+              "y": -0.11,
+              "z": -0.2319,
+              "ry": 54.703,
+              "sx": 0.434,
+              "sy": 0.636,
+              "sz": 0.3499
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tide1",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.3643,
+              "y": -0.11,
+              "z": -0.3083,
+              "ry": 8.987,
+              "sx": 0.433,
+              "sy": 0.884,
+              "sz": 0.4909
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tide2",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.0093,
+              "y": -0.11,
+              "z": 0.044,
+              "ry": -44.499,
+              "sx": 0.323,
+              "sy": 0.737,
+              "sz": 0.3596
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tide0",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.7184,
+              "y": -0.11,
+              "z": 0.0089,
+              "ry": -12.513,
+              "sx": 0.503,
+              "sy": 0.363,
+              "sz": 0.4101
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tide1",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foot5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.0733,
+              "y": -0.11,
+              "z": 0.0541,
+              "ry": 83.959,
+              "sx": 0.513,
+              "sy": 1.042,
+              "sz": 0.4439
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tide2",
+              "material": "mountain"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 2.24,
+          "depth": 0.76
+        }
+      }
+    ]
+  }
+}

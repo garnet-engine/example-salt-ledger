@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "root": {"id": "windmill",
+   "components": [{"type": "footprint", "version": 1, "values": {"width": 1.92, "depth": 1.92}}],
+    "children": [
+    {"id": "tower",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"sx": 1.15, "sy": 3.85, "sz": 1.15}},
+      {"type": "surface", "version": 1, "values": {"mesh": "tower", "material": "limestone"}}
+    ]},
+    {"id": "cap",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 3.8, "sx": 1.29, "sy": 1.45, "sz": 1.29}},
+      {"type": "surface", "version": 1, "values": {"mesh": "hat", "material": "slate"}}
+    ]},
+    {"id": "wheel",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 3.55, "z": 1.18, "sx": 1.24, "sy": 1.24, "sz": 1.24, "rz": 15.4699}}
+    ],
+     "children": [
+      {"id": "wheel-assembly",
+       "instance": "windrotor"}
+    ]},
+    {"id": "door",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.69, "z": 1.09, "sx": 0.68, "sy": 1.38, "sz": 0.08}},
+      {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "walnut"}}
+    ]}
+  ]}
+}

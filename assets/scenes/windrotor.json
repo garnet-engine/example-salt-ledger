@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "root": {"id": "windrotor",
+   "components": [
+    {"type": "rotor", "version": 1, "values": {"speed": 0.54}}
+  ],
+   "children": [
+    {"id": "blade0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {}}
+    ],
+     "children": [
+      {"id": "bladebeam0",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.97, "sx": 0.1, "sy": 2.08, "sz": 0.1}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "walnut"}}
+      ]},
+      {"id": "canvas0-0",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 0.62, "sx": 0.46, "sy": 0.2, "sz": 0.055}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas0-1",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 0.89, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 2.8648}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas0-2",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 1.16, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 5.7296}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas0-3",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 1.43, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 8.5944}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas0-4",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 1.7, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 11.4592}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]}
+    ]},
+    {"id": "blade1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"rz": 90.0002}}
+    ],
+     "children": [
+      {"id": "bladebeam1",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.97, "sx": 0.1, "sy": 2.08, "sz": 0.1}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "walnut"}}
+      ]},
+      {"id": "canvas1-0",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 0.62, "sx": 0.46, "sy": 0.2, "sz": 0.055}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas1-1",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 0.89, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 2.8648}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas1-2",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 1.16, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 5.7296}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas1-3",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 1.43, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 8.5944}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas1-4",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 1.7, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 11.4592}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]}
+    ]},
+    {"id": "blade2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"rz": 180.0004}}
+    ],
+     "children": [
+      {"id": "bladebeam2",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.97, "sx": 0.1, "sy": 2.08, "sz": 0.1}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "walnut"}}
+      ]},
+      {"id": "canvas2-0",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 0.62, "sx": 0.46, "sy": 0.2, "sz": 0.055}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas2-1",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 0.89, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 2.8648}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas2-2",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 1.16, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 5.7296}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas2-3",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 1.43, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 8.5944}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas2-4",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 1.7, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 11.4592}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]}
+    ]},
+    {"id": "blade3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"rz": 270.0006}}
+    ],
+     "children": [
+      {"id": "bladebeam3",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.97, "sx": 0.1, "sy": 2.08, "sz": 0.1}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "walnut"}}
+      ]},
+      {"id": "canvas3-0",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 0.62, "sx": 0.46, "sy": 0.2, "sz": 0.055}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas3-1",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 0.89, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 2.8648}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas3-2",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 1.16, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 5.7296}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas3-3",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 1.43, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 8.5944}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]},
+      {"id": "canvas3-4",
+       "components": [
+        {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.21, "y": 1.7, "sx": 0.46, "sy": 0.2, "sz": 0.055, "rz": 11.4592}},
+        {"type": "surface", "version": 1, "values": {"mesh": "box", "material": "canvas"}}
+      ]}
+    ]}
+  ]}
+}

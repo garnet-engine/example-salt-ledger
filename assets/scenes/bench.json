@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "root": {
+    "id": "bench",
+    "children": [
+      {
+        "id": "leg0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.63,
+              "y": 0.24,
+              "sx": 0.12,
+              "sy": 0.48,
+              "sz": 0.38
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "leg1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.63,
+              "y": 0.24,
+              "sx": 0.12,
+              "sy": 0.48,
+              "sz": 0.38
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "seat",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.53,
+              "sx": 1.65,
+              "sy": 0.09,
+              "sz": 0.46
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "back",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.82,
+              "z": -0.2,
+              "sx": 1.65,
+              "sy": 0.28,
+              "sz": 0.08
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "teal"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 1.72,
+          "depth": 0.55
+        }
+      }
+    ]
+  }
+}

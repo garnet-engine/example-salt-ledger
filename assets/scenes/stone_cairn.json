@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "root": {
+    "id": "stone_cairn",
+    "components": [{"type": "footprint", "version": 1, "values": {"width": 1.2, "depth": 0.81}}],
+    "children": [
+      {
+        "id": "course0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "sx": 0.81,
+              "sy": 0.35,
+              "sz": 0.68
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "rock",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "course1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.0589,
+              "y": 0.24,
+              "z": -0.14,
+              "ry": 38,
+              "sx": 0.728,
+              "sy": 0.35,
+              "sz": 0.605
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "rock",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "course2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.0637,
+              "y": 0.48,
+              "z": -0.28,
+              "ry": 76,
+              "sx": 0.646,
+              "sy": 0.35,
+              "sz": 0.53
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "rock",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "course3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.0099,
+              "y": 0.72,
+              "z": -0.42,
+              "ry": 114,
+              "sx": 0.564,
+              "sy": 0.35,
+              "sz": 0.455
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "rock",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "course4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.053,
+              "y": 0.96,
+              "z": -0.56,
+              "ry": 152,
+              "sx": 0.482,
+              "sy": 0.35,
+              "sz": 0.38
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "rock",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "course5",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.0671,
+              "y": 1.2,
+              "z": -0.7,
+              "ry": 190,
+              "sx": 0.4,
+              "sy": 0.35,
+              "sz": 0.305
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "rock",
+              "material": "mountain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "copper_pin",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 1.47,
+              "z": -0.64,
+              "sx": 0.072,
+              "sy": 0.37,
+              "sz": 0.072
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "brass"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

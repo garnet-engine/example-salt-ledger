@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "root": {"id": "room3",
+   "children": [
+    {"id": "furnishing0",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -3.5, "z": -2, "sx": 0.83, "sy": 0.83, "sz": 0.83}}
+    ],
+     "children": [
+      {"id": "furnishing0-assembly",
+       "instance": "kiln"}
+    ]},
+    {"id": "furnishing1",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 2.3, "z": -2.2, "sx": 0.83, "sy": 0.83, "sz": 0.83}}
+    ],
+     "children": [
+      {"id": "furnishing1-assembly",
+       "instance": "glazeware"}
+    ]},
+    {"id": "furnishing2",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 3.8, "z": -0.45, "sx": 0.83, "sy": 0.83, "sz": 0.83}}
+    ],
+     "children": [
+      {"id": "furnishing2-assembly",
+       "instance": "pot"}
+    ]},
+    {"id": "furnishing3",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -3.8, "z": 2.3, "sx": 0.83, "sy": 0.83, "sz": 0.83}}
+    ],
+     "children": [
+      {"id": "furnishing3-assembly",
+       "instance": "pitcher"}
+    ]},
+    {"id": "furnishing4",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.1, "z": -2, "sx": 0.83, "sy": 0.83, "sz": 0.83}}
+    ],
+     "children": [
+      {"id": "furnishing4-assembly",
+       "instance": "lamp"}
+    ]}
+  ]}
+}

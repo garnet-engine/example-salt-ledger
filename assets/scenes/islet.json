@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "root": {"id": "islet",
+   "components": [{"type": "footprint", "version": 1, "values": {"width": 1.27, "depth": 0.89}}],
+    "children": [
+    {"id": "rock",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": -0.4, "sx": 1.3, "sy": 1.17, "sz": 0.91}},
+      {"type": "surface", "version": 1, "values": {"mesh": "rock", "material": "mountain"}}
+    ]},
+    {"id": "outcrop",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 1.04, "y": -0.44, "z": 0.33, "sx": 0.81, "sy": 0.89, "sz": 0.83}},
+      {"type": "surface", "version": 1, "values": {"mesh": "rock", "material": "mountain"}}
+    ]}
+  ]}
+}

@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "root": {
+    "id": "fern_stool",
+    "children": [
+      {
+        "id": "stool",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.19,
+              "z": -0.09,
+              "rz": -9,
+              "sx": 0.24,
+              "sy": 0.68,
+              "sz": 0.25
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "tower",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "root",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.21,
+              "y": -0.11,
+              "z": -0.04,
+              "sx": 0.45,
+              "sy": 0.38,
+              "sz": 0.3
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "rock",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "bracken",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.19,
+              "z": 0.11,
+              "ry": 12
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "bracken-face",
+            "components": [
+              {
+                "type": "garnet.transform3d",
+                "version": 1,
+                "values": {
+                  "x": -0.615,
+                  "y": 0.99,
+                  "sx": 1.23,
+                  "sy": 0.99
+                }
+              },
+              {
+                "type": "surface",
+                "version": 1,
+                "values": {
+                  "mesh": "spray",
+                  "material": "leaf4"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "coil",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.26,
+              "z": -0.21,
+              "ry": -53
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "coil-face",
+            "components": [
+              {
+                "type": "garnet.transform3d",
+                "version": 1,
+                "values": {
+                  "x": -0.475,
+                  "y": 0.71,
+                  "sx": 0.95,
+                  "sy": 0.71
+                }
+              },
+              {
+                "type": "surface",
+                "version": 1,
+                "values": {
+                  "mesh": "spray",
+                  "material": "leaf4"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "spear",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.31,
+              "z": -0.24,
+              "ry": 62
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "spear-face",
+            "components": [
+              {
+                "type": "garnet.transform3d",
+                "version": 1,
+                "values": {
+                  "x": -0.29,
+                  "y": 0.75,
+                  "sx": 0.58,
+                  "sy": 0.75
+                }
+              },
+              {
+                "type": "surface",
+                "version": 1,
+                "values": {
+                  "mesh": "spray",
+                  "material": "leaf0"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 0.78,
+          "depth": 0.64
+        }
+      }
+    ]
+  }
+}

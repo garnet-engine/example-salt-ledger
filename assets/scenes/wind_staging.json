@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "root": {
+    "id": "wind_staging",
+    "children": [
+      {
+        "id": "tread0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.12,
+              "sx": 1.82,
+              "sy": 0.15,
+              "sz": 0.24
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tread1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.175,
+              "z": -0.22,
+              "sx": 1.82,
+              "sy": 0.15,
+              "sz": 0.24
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tread2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.23,
+              "z": -0.44,
+              "sx": 1.82,
+              "sy": 0.15,
+              "sz": 0.24
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tread3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.285,
+              "z": -0.66,
+              "sx": 1.82,
+              "sy": 0.15,
+              "sz": 0.24
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tread4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.34,
+              "z": -0.88,
+              "sx": 1.82,
+              "sy": 0.15,
+              "sz": 0.24
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "driftwood"
+            }
+          }
+        ]
+      },
+      {
+        "id": "flag",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.64,
+              "y": 0.28,
+              "z": -0.82,
+              "sx": 0.75,
+              "sy": 0.75,
+              "sz": 0.75
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "flag-asset",
+            "instance": "sail"
+          }
+        ]
+      }
+    ]
+  }
+}

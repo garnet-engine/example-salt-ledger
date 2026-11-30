@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "root": {"id": "gauge_station",
+   "children": [
+    {"id": "sighting",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": -0.55}}
+    ],
+     "children": [
+      {"id": "sighting-assembly",
+       "instance": "scope"}
+    ]},
+    {"id": "reading",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.65}}
+    ],
+     "children": [
+      {"id": "reading-assembly",
+       "instance": "gauge"}
+    ]},
+    {"id": "case",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"z": -0.66, "sx": 0.56, "sy": 0.56, "sz": 0.56}}
+    ],
+     "children": [
+      {"id": "case-assembly",
+       "instance": "cargo"}
+    ]}
+  ]}
+}

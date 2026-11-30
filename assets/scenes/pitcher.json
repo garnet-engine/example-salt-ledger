@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "root": {"id": "pitcher",
+   "children": [
+    {"id": "body",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"sx": 0.21, "sy": 0.5, "sz": 0.21}},
+      {"type": "surface", "version": 1, "values": {"mesh": "jug", "material": "cream"}}
+    ]},
+    {"id": "lip",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"y": 0.49, "sx": 0.13, "sy": 0.035, "sz": 0.13}},
+      {"type": "surface", "version": 1, "values": {"mesh": "band", "material": "copper"}}
+    ]},
+    {"id": "handle",
+     "components": [
+      {"type": "garnet.transform3d", "version": 1, "values": {"x": 0.15, "y": 0.25, "sx": 0.14, "sy": 0.14, "sz": 0.14}},
+      {"type": "surface", "version": 1, "values": {"mesh": "handle", "material": "cream"}}
+    ]}
+  ]}
+}

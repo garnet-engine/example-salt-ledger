@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "root": {
+    "id": "pipe_barrier",
+    "children": [
+      {
+        "id": "run0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.04,
+              "y": 0.34,
+              "rz": -90,
+              "sx": 0.094,
+              "sy": 2.08,
+              "sz": 0.094
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "copper"
+            }
+          }
+        ]
+      },
+      {
+        "id": "run1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.04,
+              "y": 0.63,
+              "rz": -90,
+              "sx": 0.094,
+              "sy": 2.08,
+              "sz": 0.094
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "copper"
+            }
+          }
+        ]
+      },
+      {
+        "id": "collar0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.06,
+              "y": 0.34,
+              "rz": -90,
+              "sx": 0.125,
+              "sy": 0.085,
+              "sz": 0.125
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "collar1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.54,
+              "y": 0.34,
+              "rz": -90,
+              "sx": 0.125,
+              "sy": 0.085,
+              "sz": 0.125
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "collar2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.02,
+              "y": 0.34,
+              "rz": -90,
+              "sx": 0.125,
+              "sy": 0.085,
+              "sz": 0.125
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "collar3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.5,
+              "y": 0.34,
+              "rz": -90,
+              "sx": 0.125,
+              "sy": 0.085,
+              "sz": 0.125
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "collar4",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.02,
+              "y": 0.34,
+              "rz": -90,
+              "sx": 0.125,
+              "sy": 0.085,
+              "sz": 0.125
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "brass"
+            }
+          }
+        ]
+      },
+      {
+        "id": "saddle0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.9,
+              "y": 0.17,
+              "sx": 0.22,
+              "sy": 0.34,
+              "sz": 0.34
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "saddle1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 0.9,
+              "y": 0.17,
+              "sx": 0.22,
+              "sy": 0.34,
+              "sz": 0.34
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "box",
+              "material": "iron"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 2.1,
+          "depth": 0.37
+        }
+      }
+    ]
+  }
+}

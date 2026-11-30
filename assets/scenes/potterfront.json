@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "root": {
+    "id": "potterfront",
+    "children": [
+      {
+        "id": "shade",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -0.76,
+              "y": 1.88,
+              "z": 0.18,
+              "sx": 0.8,
+              "sy": 0.8,
+              "sz": 0.8
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "shade-part",
+            "instance": "awning"
+          }
+        ]
+      },
+      {
+        "id": "jugs",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": 1.03,
+              "z": 0.19,
+              "sx": 0.64,
+              "sy": 0.64,
+              "sz": 0.64
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "jugs-part",
+            "instance": "glazeware"
+          }
+        ]
+      },
+      {
+        "id": "tall",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.49,
+              "y": 0.01,
+              "z": 0.33
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "tall-part",
+            "instance": "pot"
+          }
+        ]
+      },
+      {
+        "id": "short",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "x": -1.03,
+              "y": 0.01,
+              "z": 0.35
+            }
+          }
+        ],
+        "children": [
+          {
+            "id": "short-part",
+            "instance": "pitcher"
+          }
+        ]
+      }
+    ]
+  }
+}

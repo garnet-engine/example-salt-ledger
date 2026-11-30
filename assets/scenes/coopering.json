@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "root": {
+    "id": "coopering",
+    "children": [
+      {
+        "id": "staves",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "sx": 0.39,
+              "sy": 0.94,
+              "sz": 0.39
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "barrel",
+              "material": "walnut"
+            }
+          }
+        ]
+      },
+      {
+        "id": "hoop0",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.11,
+              "sx": 0.356,
+              "sy": 0.055,
+              "sz": 0.356
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "hoop1",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.28,
+              "sx": 0.39,
+              "sy": 0.055,
+              "sz": 0.39
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "hoop2",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.7,
+              "sx": 0.39,
+              "sy": 0.055,
+              "sz": 0.39
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "hoop3",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.86,
+              "sx": 0.353,
+              "sy": 0.055,
+              "sz": 0.353
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "band",
+              "material": "iron"
+            }
+          }
+        ]
+      },
+      {
+        "id": "lid",
+        "components": [
+          {
+            "type": "garnet.transform3d",
+            "version": 1,
+            "values": {
+              "y": 0.925,
+              "sx": 0.32,
+              "sy": 0.022,
+              "sz": 0.32
+            }
+          },
+          {
+            "type": "surface",
+            "version": 1,
+            "values": {
+              "mesh": "disc",
+              "material": "driftwood"
+            }
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "footprint",
+        "version": 1,
+        "values": {
+          "width": 0.79,
+          "depth": 0.78
+        }
+      }
+    ]
+  }
+}
