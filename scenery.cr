@@ -244,7 +244,7 @@ module Ledger
         piece(BLOCK, 0, 0, -3, 13, 4, 0.35, CREAM)
         (-6..6).each { |i| piece(BLOCK, i, 0, -2.8, 0.10, 4, 0.2, WOOD) }
         5.times { |i| piece(BLOCK, i*1.8 - 3.6, 0, -2, 1.7, 1.0, 0.8, WOOD); piece(BLOCK, i*1.8 - 3.6, 1, -2, 1.8, 0.10, 0.95, BRASS) }
-        12.times { |i| piece(BLOCK, r.rand(-4.0..4.0), 1.11, -2, 0.32, 0.13, 0.36, CREAM, r.rand*0.1) }
+        12.times { piece(BLOCK, r.rand(-4.0..4.0), 1.11, -2, 0.32, 0.13, 0.36, CREAM, r.rand*0.1) }
       else
         sky_parameters = Shaders::Sky::SkyParameters.new
         sky_parameters.sky = StaticArray[@sky.red, @sky.green, @sky.blue]
@@ -286,7 +286,7 @@ module Ledger
           stream = Garnet::Model::Geometry.loft(banks, closed: false)
           @stream_mesh = stream
           @stream = mesh_node(stream, Mat.identity, G::Material3D.new(program: BROOK_SHADER, alpha: :blend, casts_shadow: false))
-          18.times { |i| tree(r.rand(-19.0..19.0), -3.7 - r.rand*10, 0.9 + r.rand*0.80, r) }
+          18.times { tree(r.rand(-19.0..19.0), -3.7 - r.rand*10, 0.9 + r.rand*0.80, r) }
           tree(-9.8, 2.8, 1.28, r)
           tree(9.9, 2.1, 1.52, r)
         elsif id == 4
