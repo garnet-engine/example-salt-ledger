@@ -9,6 +9,7 @@ require "./assemblies"
 require "garnet-scene"
 require "garnet-model"
 require "./lookahead"
+require "./shaders/*"
 
 module Ledger
   alias G = Garnet::Graphics
@@ -31,11 +32,11 @@ module Ledger
     @sea : Garnet::Entity
     @sky : Color = Color::BLACK
     FRAME        = G::RenderTarget.new(1536, 960)
-    SKY_SHADER   = G::Fragment3D.new(glsl: {{ read_file("#{__DIR__}/sky.glsl") }})
-    BROOK_SHADER = G::Fragment3D.new(glsl: {{ read_file("#{__DIR__}/brook.glsl") }})
+    SKY_SHADER   = G::Fragment3D.new(Shaders::Sky::SKY_FRAGMENT, Shaders::Sky::SkyParameters)
+    BROOK_SHADER = G::Fragment3D.new(Shaders::Brook::BROOK_FRAGMENT, Shaders::Brook::BrookParameters)
     @stream : Garnet::Entity?
     @stream_mesh : G::Mesh3D?
-    WATER_SHADER = G::Fragment3D.new(glsl: {{ read_file("#{__DIR__}/coast.glsl") }})
+    WATER_SHADER = G::Fragment3D.new(Shaders::Coast::COAST_FRAGMENT, Shaders::Coast::CoastParameters)
     @root : Garnet::Entity
     @camera : Garnet::Entity
     @feet : Array(Garnet::Entity)
@@ -60,6 +61,7 @@ module Ledger
     @atlas : G::Texture = Ledger.texture("crew.png")
 
     @location : Garnet::Entity?
+
     def project(point)
       @world.plugin?(Garnet::Scene::Plugin).try(&.scene.world_to_screen_3d(@camera, point)) || {480_f32, 285_f32}
     end
@@ -244,7 +246,9 @@ module Ledger
         5.times { |i| piece(BLOCK, i*1.8 - 3.6, 0, -2, 1.7, 1.0, 0.8, WOOD); piece(BLOCK, i*1.8 - 3.6, 1, -2, 1.8, 0.10, 0.95, BRASS) }
         12.times { |i| piece(BLOCK, r.rand(-4.0..4.0), 1.11, -2, 0.32, 0.13, 0.36, CREAM, r.rand*0.1) }
       else
-        sky = G::Material3D.new(program: SKY_SHADER, casts_shadow: false, parameters: StaticArray[@sky.red, @sky.green, @sky.blue, 0_f32])
+        sky_parameters = Shaders::Sky::SkyParameters.new
+        sky_parameters.sky = StaticArray[@sky.red, @sky.green, @sky.blue]
+        sky = G::Material3D.new(program: SKY_SHADER, casts_shadow: false, parameters: G::ShaderParameters.new(sky_parameters))
         mesh_node(G::Mesh3D::PLANE, Mat.identity.translate(-95_f32, 59_f32, -54_f32).scale(190_f32, 67_f32, 1_f32), sky)
         ridge(id, -22, true)
         ridge(id, -12, false)
@@ -497,7 +501,9 @@ module Ledger
         shadow << S::Transform3D.new(Mat.identity.translate(x - size/2, (t.height(x, z) + 0.04).to_f32, z - 0.22_f32).rotate_x((-Math::PI/2).to_f32).scale(size, 0.57_f32, 1_f32))
       end
       if (brook = @stream) && (bed = @stream_mesh)
-        brook << S::MeshDrawable3D.new(bed, G::Material3D.new(program: BROOK_SHADER, alpha: :blend, casts_shadow: false, parameters: StaticArray[time.to_f32, 0_f32, 0_f32, 0_f32]))
+        brook_parameters = Shaders::Brook::BrookParameters.new
+        brook_parameters.time = time.to_f32
+        brook << S::MeshDrawable3D.new(bed, G::Material3D.new(program: BROOK_SHADER, alpha: :blend, casts_shadow: false, parameters: G::ShaderParameters.new(brook_parameters)))
       end
       @burst << S::Visibility.new(battle && impact > 0 && stamp >= 0)
       if battle && impact > 0 && stamp >= 0
@@ -515,7 +521,10 @@ module Ledger
       @sea << S::Visibility.new(!t.inside && ({0, 1, 4}.includes?(t.place)))
       water_level = t.place == 4 ? Mat.identity.translate(0_f32, -0.49_f32, 9.5_f32).scale(80_f32, 0.05_f32, 12_f32) : Mat.identity.translate(0_f32, -0.96_f32, 0_f32).scale(120_f32, 0.05_f32, 120_f32)
       @sea << S::Transform3D.new(water_level)
-      @sea << S::MeshDrawable3D.new(BLOCK, G::Material3D.new(program: WATER_SHADER, casts_shadow: false, parameters: StaticArray[time.to_f32, t.place.to_f32, 0_f32, 0_f32]))
+      coast = Shaders::Coast::CoastParameters.new
+      coast.time = time.to_f32
+      coast.place = t.place.to_f32
+      @sea << S::MeshDrawable3D.new(BLOCK, G::Material3D.new(program: WATER_SHADER, casts_shadow: false, parameters: G::ShaderParameters.new(coast)))
       @camera << S::ScreenCamera3D.new(root: @root, target: FRAME, clear_color: @sky)
     end
 

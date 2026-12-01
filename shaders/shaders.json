@@ -1,0 +1,1 @@
+{"namespace": "Ledger::Shaders", "crystal": ".", "programs": ["sky.slang", "brook.slang", "coast.slang"]}
