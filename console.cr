@@ -89,8 +89,22 @@ module Ledger
       end
     end
 
-    def family(name)
-      T.system_family(name)
+    # Font files for the named families where Core Text is unavailable,
+    # in the Windows `Fonts` folder.
+    FONT_FILES = {"Arial" => "arial.ttf", "Georgia" => "georgia.ttf"}
+
+    # The installed *name* family: through Core Text on macOS, otherwise its
+    # file in `%WINDIR%\Fonts`, or the platform's default interface font
+    # where that file is missing.
+    def family(name : String) : T::FontFamily
+      {% if flag?(:darwin) %}
+        T.system_family(name)
+      {% else %}
+        windows = ENV["WINDIR"]? || ENV["SystemRoot"]? || "C:\\Windows"
+        path = Path.windows(windows).join("Fonts", FONT_FILES[name]).to_s
+        return T.system_family unless File.file?(path)
+        T::FontFamily.new([T::HarfBuzzFont.load(Garnet::Content::FileSource.new(path)).as(T::Font)])
+      {% end %}
     end
 
     def close

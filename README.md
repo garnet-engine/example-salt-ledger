@@ -22,6 +22,17 @@ open '/private/tmp/ledger-release/The Salt Ledger.app'
 
 The packager expects an unused output path and applies an ad-hoc signature for local play.
 
+## Run on Windows
+
+From a Visual Studio 2022 Developer prompt with Crystal 1.19.1, GNU make, GLFW 3.4 (`lib-vc2022` on `CRYSTAL_LIBRARY_PATH`) and the vcpkg ports `harfbuzz[core]`, `fribidi` and `libunibreak` (`x64-windows`, `lib` on `CRYSTAL_LIBRARY_PATH`, `bin` on `PATH`):
+
+```sh
+garnet build --target desktop-gl      # or desktop-vulkan, with the Vulkan SDK installed
+.garnet/build/desktop-gl-debug/SaltLedger.exe
+```
+
+The interface uses Arial and Georgia from `%WINDIR%\Fonts`. The `windows` CI job builds both targets and renders them on Mesa's llvmpipe and lavapipe.
+
 ## Controls
 
 |Action|Keyboard|Gamepad|
