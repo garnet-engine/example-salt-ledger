@@ -1,9 +1,5 @@
 {
   "guid": "382217e7-81f2-449c-9d25-d53768a757f7",
   "kind": "texture",
-  "settings": {
-    "mipmaps": false,
-    "compression": "none",
-    "color_space": "srgb"
-  }
+  "settings": {}
 }
