@@ -17,6 +17,9 @@ struct SPIRV_Cross_Input
     float2 garnet_link5 : TEXCOORD5;
     float2 garnet_link6 : TEXCOORD6;
     float2 garnet_link7 : TEXCOORD7;
+    float4 garnet_link8 : TEXCOORD8;
+    float4 garnet_link9 : TEXCOORD9;
+    float4 garnet_link10 : TEXCOORD10;
     float4 garnet_link_position : SV_Position;
 };
 
